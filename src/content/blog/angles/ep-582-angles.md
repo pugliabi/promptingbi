@@ -32,6 +32,8 @@ Ore file. Draft later from `transcripts/ep-582.txt`. Do not treat this as the ar
 
 **The subscription is a temporary report. The prompt leaves with them.** Title direction: "Shadow AI Is Shadow BI With a Login" or "Who Owns the Prompt When They Leave?" Plot: the refusal-is-not-free open (the Thanksgiving ducks, lightly), the Power BI history in one pass, the FTE report they could not download, then the minimum bar (a shared place for the skill and the prompt) that points at the distributed-wisdom post instead of repeating it. Close on why a BI person is already trained for this and the AI CoE is the same job with a new queue. Ask him if the FTE story is still one he wants in public. No company name beyond what he said on the recording.
 
+**Update from ep 585 (2026-11-23).** Do not hang the title on "prompt." On 585 Mike draws the line live: a prompt is what you type in the chat. Agent instructions are documentation of the system. Tommy accepts it ("my prompt is literally 'read master sequence'"). Mike's counter there is the one this post has to answer: the code is the documentation, so point an agent at it. Tommy's answer is that the dependencies live outside the file. If 582 and 585 both get drafted, 582 keeps the personal-subscription exit and 585 takes the code-is-documentation fight. See `ep-585-angles.md`.
+
 ## Other angles
 
 ### "Hold Tight" Is the Expensive Answer
