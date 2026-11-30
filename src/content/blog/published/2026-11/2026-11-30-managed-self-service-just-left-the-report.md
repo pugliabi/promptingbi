@@ -4,7 +4,7 @@ date: 2026-11-30T09:00:00Z
 permalink: "2026/11/30/managed-self-service-just-left-the-report"
 description: "Managed self-service always governed the report. With Fabric apps GA, it has to govern who gets a database. Here's Fab MSS and the rules I'd use."
 featured: /images/2026/11/managed-self-service-just-left-the-report-banner.jpg
-draft: true
+draft: false
 tags:
   - microsoft-fabric
   - power-bi
