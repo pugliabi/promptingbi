@@ -80,3 +80,11 @@ Neighbors to point at, not repeat: Tiger Team (Sept 18) owns "the three ownershi
 His calls: name stays Fab MSS. Nov 19 tension = the same split as Power BI MSS (BI owns gold data and production/leadership apps, teams own team apps on a database BI hands them). Rules = own database per team, read gold through shortcuts or read-only connectors, never write to gold, named owner. HorizonDB gets a full "BI never needed vector search" paragraph. Date Nov 30. No real story given, so the operations approval app stays hypothetical.
 
 Drafted: `drafts/2026-11-30-managed-self-service-just-left-the-report.md`, Notion https://app.notion.com/p/428e74c69c1881cca04adbf42618ab62 (Episode relation 587, 578, 582). Filed as Ideas: "The Database Came Back. It Isn't for the Report." (vector-search paragraph now spent, lead with 581's inversion) and "Ignite Was a Backend Conference" (wait for Part 2). Facts checked against the Azure Ignite blog: Fabric apps GA, Fabric HorizonDB public preview and the Postgres backend for Fabric apps, Database Hub GA. The 100,000-apps number was not verified and stays out.
+
+## Filed 2026-12-02
+
+Cross-episode pitches that draw on 587. Claimed, do not re-pitch.
+- Idea: [One Intake Form for Everything Built Without You](https://app.notion.com/p/42ae74c69c1881a6bba0ccb51d9972e9) (583, 584, 585, 587). Fab MSS team databases are one of the three builders.
+- Idea: [BI Learns Retrieval](https://app.notion.com/p/42ae74c69c18813eb98ac51c419e475d) (587, 585). The hands-on build after the MSS post's vector-search section.
+- EMP 591, Dec 22: [Four SQL Surfaces, One Bake-Off](https://app.notion.com/p/42ae74c69c1881f2b0d4fbb128900131). Mike's "rerun the workloads on HorizonDB" challenge plus the four-SQL list. Overlaps the old unnumbered EMP row "Fabric Decision Guide - Choose A Data Store" (Feb 2025).
+- EMP, unscheduled: [Fabric Apps in Power BI Desktop](https://app.notion.com/p/42ae74c69c18814987a5ccce22f3a247). The deferred deep dive. Schedule when the Desktop build ships.

@@ -79,3 +79,10 @@ Third article, separate, and thinner: **Solutions Intelligence.** He offered the
 
 **Thesis:** Leadership should do the Friday-to-Monday refinement themselves. BI shows up when the loop has found the thing people will actually use.
 **Plot:** one section inside the bookmark post. The iPod story is the permission to let them iterate. It is not its own argument.
+
+## Filed 2026-12-02
+
+Cross-episode pitches that draw on 584. Claimed, do not re-pitch.
+- Idea: [One Intake Form for Everything Built Without You](https://app.notion.com/p/42ae74c69c1881a6bba0ccb51d9972e9) (583, 584, 585, 587). Uses "what data are you using?"
+- EMP 593, Dec 29: [Certified, When an Agent Built It](https://app.notion.com/p/42ae74c69c18816bb9c5ec69fad9f17f). The promised mailbag on certifying explorations, with 579's "don't certify a black box."
+- EMP, unscheduled: [Can a BI Team Run the Software Team's Agent Pipeline?](https://app.notion.com/p/42ae74c69c18814fafcfd27669bde090). Mike's PR pipeline against Tommy's "your team was already an app team."

@@ -56,3 +56,10 @@ Tommy turned 583 + 584 into a three-part series, `series.id: when-leadership-bui
 ### Ask Them If They're Using AI Before You Preach Governance
 **Thesis:** The first move is not a policy. It is the question. Most leaders will say yes. Then you offer to build off what they already prototyped.
 **Plot:** culture piece, probably a section of AI P2P rather than its own post.
+
+## Filed 2026-12-02
+
+Cross-episode pitches that draw on 583. Claimed, do not re-pitch.
+- Idea: [One Intake Form for Everything Built Without You](https://app.notion.com/p/42ae74c69c1881a6bba0ccb51d9972e9) (583, 584, 585, 587).
+- EMP 594, Dec 31: [What Does an Agent Need to Read Your Model?](https://app.notion.com/p/42ae74c69c18817ab413d18d6cd04f98). Settles the XMLA / Build permission tangle and Mike's "wrong side of the fence" point. Unblocks the "Self-Service Moved Into the Agent" Idea.
+- EMP 593, Dec 29: [Certified, When an Agent Built It](https://app.notion.com/p/42ae74c69c18816bb9c5ec69fad9f17f). Uses Mike's trust-path counter from 583.

@@ -88,3 +88,44 @@ Ore file. Draft later from `transcripts/ep-580.txt`. Do not treat this as the ar
 - Warehouse CI/CD. He punted.
 - Adoption roadmap scores. Mike.
 - OSI, the airport, conceptual versus physical. Mike. Tommy's only add is that the concept already exists and the fight is where you put the file. That add is the last paragraph of "the sentence has an address."
+
+## Drafted 2026-12-02
+
+- **Published 2026-12-02:** moved to `published/2026-12/`, draft: false, live at https://promptingbi.com/2026/12/02/ai-ready-data-is-a-six-story-building/. Humanizer + delete-ai-words pass before publish. Tommy shipped with the drafted defaults, leaving the open questions below unanswered, so they stand as written.
+- **Post (as drafted):** `src/content/blog/drafts/2026-12-02-ai-ready-data-is-a-six-story-building.md` (draft: true). Title "AI-Ready Data Is a Six-Story Building". Planned URL `/2026/12/02/ai-ready-data-is-a-six-story-building/`. About 2,060 words.
+- **Notion:** https://app.notion.com/p/42ae74c69c1881718090fce5780b2568 (Status Drafting, Episode relation set).
+- **Images:** `public/images/2026/12/ai-ready-data-is-a-six-story-building-{banner,boxes,routing}.jpg`. The banner is the six-floor building and is also placed inline after the floor list, so the two 4:3 diagrams went to floor 4 (separate boxes with no shared brain; the routing rule).
+
+**Spent (Tommy, by timestamp):**
+
+- 25:51 hook: the biggest client conversation, no standard in location, technology, or concept.
+- 26:42 James's definition and "that's just data-ready." Definition quoted from James's published post, not the spoken read.
+- 29:11 to 30:27 devil's advocate: data never 100 percent, holy grail, business keeps changing, walls and door before the foundation. 34:21 no purpose means you don't know what ready or done is. 35:48 to 36:19 don't boil the ocean, pointed and targeted models.
+- 38:34 to 39:31 ground zero: why did you choose this model, cart before the horse, governance foundation with accountability, ownership. 41:10 restated with data stewards.
+- 41:10 FTE story (two departments, product, category, subcategory, two definitions of a book), no company name. 41:37 floors one and two lists. 42:20 marketing hot take.
+- 47:48 to 49:01 "the problem is the technology, or really the location"; conceptual model exists anyway; the list of boxes.
+- 53:02 to 55:07 James's two routing sentences (quoted from his published post), choose the action first, data agent / Copilot / Anthropic self-service, no shared brain, "I don't want to call it a problem."
+- 1:00:17 to 1:07:38 the per-model skill position, written as unresolved. 1:11:45 "maybe a new concept besides skill."
+- 1:12:16 the six floors. 1:14:33 floor three tightened to distribute and trust, written as "I got pushed on that, and fairly."
+- Co-host material used only as an unattributed counterpoint: skills as general processes across many models, model-specific rules attached to the tables (1:08:02 to 1:09:25).
+
+**Left out:**
+
+- "Stop saying you do AI" (36:19). Still a clean leftover.
+- "The sentence has an address" is now partly spent: the routing rule is one subsection inside floor 4. If it becomes its own post, it needs a new worked split, not James's two sentences again.
+- Everything on the "Do not pull" list: OSI airport, three copies of one table, Fabric SQL, warehouse CI/CD, adoption roadmap scores, Max Weber, the OneLake ranking, the tinkering/Skill Vault beat.
+- Co-host-only lines: model readability (34:51), the "owner of the domain" framing, "nothing different in 10 years," the Fabric IQ MCP handoff gap, the Claude / Foundry / harness / Genie list, the certification question, meeting notes attached to a table.
+
+**Attribution correction to the lock above:** item 4 says "He does not care, on the close, which implementation wins." On re-read, 1:14:33 ("We're going to debate about what is a skill and what is the ontology object? Regardless, they're both needed. I don't really care what you do with them") sits inside the co-host's step-by-step review of the list (he says "I agree with that one" per floor, then "what did you mean by five"). Not used as Tommy's. The post only claims floor 4 needs both, which follows from Tommy putting both on one floor. Same for "ten years" at 26:42: that sentence follows "You're right," so it reads as the co-host's. The post says "since Power BI showed up," from Tommy's own 29:42.
+
+**Decided on Tommy's behalf (he was unavailable):**
+
+- Title, slug, description, tags, Notion Topics.
+- Routing rule as one subsection inside floor 4 (the angle default), with the DAX-generator mechanism linked to Microsoft Learn.
+- FTE story included, no company name, "book" left ambiguous.
+- Per-model skill disagreement included as "I haven't fully landed," with the pushback unattributed.
+- Floor 5 options limited to Tommy's own list from 54:38.
+- Semantic views described as public preview at Ignite (Nov 17, after the recording; verified on Microsoft Learn).
+- "Training" listed on floor 4 but not explained.
+- Closing prediction (some floor 4 boxes merge within a year) is the drafter's, in house style.
+- No adjacent-episode mining this run.

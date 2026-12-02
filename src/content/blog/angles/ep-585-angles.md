@@ -83,3 +83,10 @@ Third, small and contested: **Send the screenshot.** Output over token count, cl
 - Zero retention, Foundry, the intranet analogy.
 - Ignite teaser. 587 covers it.
 - The closing song.
+
+## Filed 2026-12-02
+
+Cross-episode pitches that draw on 585. Claimed, do not re-pitch.
+- Idea: [One Intake Form for Everything Built Without You](https://app.notion.com/p/42ae74c69c1881a6bba0ccb51d9972e9) (583, 584, 585, 587). Uses "the handoff carries the artifact plus the context, instructions, and skills."
+- Idea: [Skill Router: Power BI Reports](https://app.notion.com/p/42ae74c69c18812a9e77e77abd4d2380) (585, add 586 once recorded). The report sequel to the notebook router. Needs Tommy's real router.
+- Idea: [BI Learns Retrieval](https://app.notion.com/p/42ae74c69c18813eb98ac51c419e475d) (587, 585). "The router narrows attention" is Mike's theory, not Tommy's.
