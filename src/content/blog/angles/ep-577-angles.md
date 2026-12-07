@@ -28,6 +28,18 @@ Ore file. Draft later from `transcripts/ep-577.txt`. Do not treat this as the ar
 - **Joke he wants:** organizations are "lactose intolerant" around data governance. The stomach metaphor is his. Do not sand it into "change readiness."
 - **Monday, his version, not Mike's roadmap.** You cannot eat the whole pie. Life hack: leadership, or a representative from each department, in a room. Workshop the pain points and the goals. Find the pattern everyone shares (data not arriving in a relevant way, nobody agrees what a product rollup is). That gets people facing the same direction. Then you can talk budget, because now there is something they all said they wanted, and it will take time. Close: most organizations cannot stomach it because of lack of direction, lack of budget, and lack of owning ownership.
 
+## Locked 2026-12-07
+
+Tommy picked the recommendation as **Can You Stomach Data Governance?** ("lets do can you stomach data governance"). Read as a waiver of the pre-draft walk-the-areas pass, same as 584's "let's do it"; the area questions went to him after the draft.
+
+- Draft: `drafts/2026-12-07-can-you-stomach-data-governance.md`, permalink `2026/12/07/can-you-stomach-data-governance`, `draft: true`. Notion (Drafting): https://app.notion.com/p/42fe74c69c1881a89706d0ccd05e0e9a
+- Images: `public/images/2026/12/can-you-stomach-data-governance-{banner,invoice,direction,ownership,one-room}.jpg`. One-room was regenerated without the reference banner (table cards bled into the badges).
+- Spent from 577: the client security list, "whoa, a budget, a committee meeting", lactose intolerant, the 15% slice, his definition, "we finished Fabric" (a line in the definition section, not its own post), the invoice with time and dollar lines (5 hours a week per team, 5 hours of leadership, member tracking R&D), the onus on whoever wants governance, lack of direction (do-nothing committees, short term vs 12 months, sociology degree, nobody does it 40 hours a week, lip service), owning ownership in two layers (seven definitions, smoke and fire, part or color change, the kids' excuse, committee lead plus executor, reward them), the one-room workshop (product rollup), the three-lacks close.
+- Linked, not repeated: July 16 committee post (security is a feature), four pillars ("a yes with no resources attached"), contract/watchdog (input owner standoff). The Sept 2 department-head walk is close to the room; the draft keeps the room in public as the difference.
+- Unused, Mike-only: maturity levels 100-500, DGI framework and step three, data engineering support time, offboarding and My Workspace, OKRs.
+- Not from the transcript, flagged to Tommy: the three-row invoice table layout (the lines are his examples) and the AI prediction in the close.
+- Idea rows filed: [Org Apps Hold the Report and the Fabric App](https://app.notion.com/p/42fe74c69c188121863be3bbb267f65d), [Project Osmos Keeps the Task After You Disconnect](https://app.notion.com/p/42fe74c69c18811cbd04c026ca2bbf75). "You Do Not Get to Finish Fabric" not filed; it's spent as a line.
+
 ## Recommendation
 
 **Three lacks, and the definition that makes them obvious.** Title direction: "Security Is 15% of Data Governance" or "The Invoice Data Governance Actually Needs." Plot: his definition (enablement, not a lock), the client who opens with the security list, then budget as an invoice, direction as the sociology problem, ownership as seven definitions plus a named lead. The workshop is the Monday close. Leaves the four-pillar agent posts and the adoption-roadmap post alone. Mike's maturity scale can be one line of "go measure yourself" if Tommy wants it, not the spine.
