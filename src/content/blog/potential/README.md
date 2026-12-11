@@ -9,8 +9,13 @@ One file per planned post, named `YYYY-MM-DD-slug.md` from the proposed date. Ea
 - **Outline**: the sections the post will walk
 - **Hook**: the opening move, one or two sentences
 - **Sources**: episode plus line or quote, attributed to a speaker (same vocative-voting rule as `angles/`; unattributed lines never go in Tommy's mouth)
+- **Flagged**: co-host, unattributed, or confidential lines kept for context only
 - **Suggested internal links**: live posts to link, by permalink
+- **Image concepts (Step 6)**: banner plus 2 to 4 diagrams, per `writing-promptingbi-articles/references/image-style.md`
 - **Open questions for Tommy**: anything to settle before drafting, including anything sensitive
+- **Remaining skill steps**: Step 4 area questions through Step 10, plus the Notion row link
+
+The angle mapping for each series (Step 3) lives in `angles/series-<id>-angles.md`.
 
 To start writing: move the file to `drafts/` (rename if the date changed, and keep `permalink` in step with it), then replace the plan with the post. Client-call material stays anonymized here. Raw client transcripts never get committed to this public repo.
 
@@ -19,4 +24,4 @@ To start writing: move the file to `drafts/` (rename if the date changed, and ke
 | Series | Parts | Dates |
 |---|---|---|
 | The Power BI Pro's AI Learning Path (`power-bi-pro-ai-learning-path`) | 3 | Dec 14, 16, 18, 2026 |
-| AI Enablement (`ai-enablement`) | 6 | Jan 4, 6, 8, 11, 13, 15, 2027 |
+| AI Enablement (`ai-enablement`) | 5 | Jan 4, 6, 8, 11, 13, 2027 |

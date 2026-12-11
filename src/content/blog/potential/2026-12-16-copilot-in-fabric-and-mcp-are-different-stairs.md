@@ -22,44 +22,68 @@ source:
   transcript: "transcripts/ep-522.txt"
 ---
 
+Notion row: https://app.notion.com/p/3c8e74c69c1881759be6cae77b035ced (Idea) · Angle map: `angles/series-power-bi-pro-ai-learning-path-angles.md`, angle B
+
 ## Hook
 
-Most AI plans for a Fabric team treat Copilot in Fabric as the first step and MCP as the place you graduate to. It isn't a ramp. If someone told me I'd mastered Copilot in Fabric and was ready for MCP, I wouldn't know what I was doing. It's a different staircase.
+Most AI plans for a Fabric team treat Copilot in Fabric as the first step and MCP as where you graduate. It isn't a ramp. If you want AI working on your models, you need an MCP, even a local one, and nothing you learn in the in-product chat gets you there.
 
 ## Outline
 
-1. **The assumed ramp.** In-product Copilot looks like the safe beginner step, with MCP and agents waiting further up the same stairs.
-2. **What Copilot in Fabric actually teaches.** Prompting inside a beginner-grade harness. It doesn't teach MCP authentication, local tools, models editing models, or working in files.
-3. **Different stairs, not a longer staircase.** No skill carries over from the in-product chat to an agent with tools. Graduating from ChatGPT to Claude Code is continuous. Graduating from Copilot in Fabric to MCP isn't, at least not today.
-4. **Which stair a working Fabric dev should take first.** For a full-time semantic model or Fabric developer who's new to AI: the MCP stair, even if it's the local one. This picks up from part 1's "IT installs it".
-5. **Where Copilot still belongs.** Consumers and light builders. Two learning paths: a general AI path and a Fabric-specific one, and they aren't the same.
-6. **The honest caveat.** The Copilot harness is getting better (FabCon, Copilot in web modeling running on the modeling MCP). Say what would have to change for this take to flip.
+1. **The assumed ramp.** In-product Copilot looks like the safe first step, with MCP and agents further up the same stairs.
+2. **What Copilot in Fabric actually teaches.** Prompting inside a harness built for beginners. It doesn't teach MCP authentication, local tools, or editing a model through an agent.
+3. **Different stairs.** The skills don't carry over from one to the other. Going from ChatGPT to Claude Code is continuous. Going from Copilot in Fabric to MCP isn't, at least not today.
+4. **Which stair a Fabric developer takes first.** For someone who builds semantic models or Fabric solutions every day but is new to AI: the MCP stair, even if it's the local one (this picks up from part 1's "IT installs it").
+5. **Two paths.** There's a general AI learning path and a Fabric-specific one, and they aren't the same. Copilot still has a place for consumers and light builders.
+6. **What would flip this take.** The Copilot harness is improving. Say what would have to change for it to become a real ramp.
 7. **Takeaways.**
 
-## Sources
+## Sources (Tommy-attributed)
 
-- ep 522 L171 (TOMMY by reply; the turn has no vocative, but Mike's next turn at L177 says "to your point, Tommy"): "going from Copilot and Fabric to MCPs is not a stepping stone. They're to me they're different set of stairs… that is not the continuous improvement of your own skill."
-- ep 522 L173 (same turn): "if I only had the skill or only had experience using Copilot and Fabric and then someone told me, 'Okay, you're good at this now. You can get to MCP.' I don't know what I'm doing… they really are different skills at this point… graduate from ChatGPT to Cloud Code, which to me makes more sense."
-- ep 522 L175 (same turn): "you don't have a continuous experience in Fabric using AI. Like I have to have the MCP… I have to understand that authentication or from using a local model."
 - ep 522 L165 (TOMMY, "Honestly, Mike…"): "for the Fabric developer… if you want to start, you kind of need the MCP even if it's the local one."
-- ep 522 L167 (TOMMY): "If you are a Fabric developer and want to start directly using AI with your models… you need an MCP. I don't know. Is that too much of a hot take?"
-- ep 522 L189 (TOMMY, same turn as "Mike, I actually already put in our backlog"): "There is a pathway to learning AI and there is a different pathway to learning AI here around Fabric too."
-- Foil, ep 522 L167–169 (MIKE): "you've already jumped from beginner mode to intermediate mode… Fabric's trying to be this onboarding ramp."
-- Foil, ep 522 L177 (MIKE, "to your point, Tommy"): "I'm immediately pushing you towards learn how to use VS code, learn how to use… the Fabric MCP modeling server."
-- Caveat, ep 542 L38 (MIKE, "Tommy we love working with"): Copilot in web modeling "does use the Power BI MCP modeling server."
-- Context, ep 552 L104–106 (MIKE, "Tommy" at L106): there's a "knowledge gap occurring between these new tools… the modeling MCP server."
+- ep 522 L167 (TOMMY, same turn): "If you are a Fabric developer and want to start directly using AI with your models with Fabric, you need an MCP. I don't know. Is that too much of a hot take?"
+- ep 522 L189 (TOMMY, same turn as "Mike, I actually already put in our backlog"): "There is a pathway to learning AI and there is a different pathway to learning AI here around Fabric too… there is still a foundation… it really does start with that ability to prompt."
+
+## Flagged (needs confirmation, or not Tommy)
+
+- ep 522 L171–175 (very likely TOMMY but UNCONFIRMED: there's no vocative in the turn, and Mike's next turn says "to your point, Tommy"): "going from Copilot and Fabric to MCPs is not a stepping stone. They're… different set of stairs" and "if I only had… experience using Copilot and Fabric and then someone told me, 'You can get to MCP.' I don't know what I'm doing." This is the title line, so Tommy has to confirm it before it's quoted or paraphrased as his.
+- ep 522 L167–169 (MIKE): "you've already jumped from beginner mode to intermediate mode… Fabric's trying to be this onboarding ramp." A foil; don't name him.
+- ep 522 L177 (MIKE): push heavy developers straight to VS Code and the modeling MCP.
+- ep 542 L38 (MIKE): Copilot in web modeling uses the modeling MCP. Context for the "what would flip this" section.
+- ep 552 L104–106 (MIKE): a knowledge gap between the new tools.
 
 ## Suggested internal links
 
-- Part 1 (rendered by the series nav, so don't hand-link it)
 - [The Context Harness and the Execution Harness: Two Harnesses, One Loop](/2026/09/25/context-harness-execution-harness/): the harness vocabulary
-- [Don't Spend Fable on the Schema](/2026/10/28/dont-spend-fable-on-the-schema/): matching model and tool to the job
-- [Fabric Is Best as a Backend](/2026/10/05/fabric-is-best-as-a-backend/): where the MCP stair leads
-- [A Data Agent Should Be a Sub-Agent](/2026/09/23/a-data-agent-should-be-a-sub-agent/): if the Copilot or data agent comparison comes up
+- [Don't Spend Fable on the Schema](/2026/10/28/dont-spend-fable-on-the-schema/): matching the tool to the job
+- [Fabric Is Best as a Backend](/2026/10/05/fabric-is-best-as-a-backend/)
+- [A Data Agent Should Be a Sub-Agent](/2026/09/23/a-data-agent-should-be-a-sub-agent/)
+
+## Image concepts (Step 6)
+
+Files go in `public/images/2026/12/`. Append the style suffix from `references/image-style.md`.
+
+- **Banner** `copilot-in-fabric-and-mcp-are-different-stairs-banner.png` (16:9): two separate staircases side by side. The left one ends at a small chat bubble. The right one climbs through a connector node to a semantic model and a dashboard.
+- **Diagram** `copilot-in-fabric-and-mcp-are-different-stairs-no-bridge.png` (4:3), for section 3: two stair sections with a visible gap between them, and dotted lines that stop short of crossing it.
+- **Diagram** `copilot-in-fabric-and-mcp-are-different-stairs-two-paths.png` (4:3), for section 5: one path splitting into two lanes, one ending at a consumer dashboard and the other at a model with ERD cards and code brackets.
 
 ## Open questions for Tommy
 
-1. The "different stairs" line is unattributed in the raw file (no vocative in the turn). It reads as you, and Mike's reply says "to your point, Tommy". Confirm it's yours before quoting.
-2. Is this still true in December? Copilot in web modeling now runs on the modeling MCP (ep 542). Does that bridge the stairs, or is it still a different harness?
-3. Do you want a short "which stair for which role" table (consumer, report builder, model developer, Fabric engineer)?
-4. Any client example where Copilot-only experience didn't carry over to an agent?
+1. Confirm that the L171 "different set of stairs" line is yours.
+2. Is the take still true now that Copilot in web modeling runs on the modeling MCP?
+3. Add a short "which stair for which role" table (consumer, report builder, model developer, Fabric engineer)?
+
+## Remaining skill steps (when Tommy writes it)
+
+1. **Step 4, walk the areas.** Ask Tommy for one sentence on each:
+   - The assumed ramp: where have you seen a team plan Copilot as step one?
+   - What Copilot teaches: what's the one thing it can't teach a Fabric dev?
+   - Different stairs: is there a client example where Copilot-only experience didn't transfer?
+   - Which stair first: what's the first job you'd hand a Fabric dev on the MCP stair?
+   - What would flip it: what feature would make Copilot a real ramp?
+2. **Step 5, draft.** 1,200 to 1,800 words. Use only the confirmed Tommy lines, with no em dashes and no podcast tells.
+3. **Step 6, images.** Generate the banner and diagrams above, then wire them in with alt text.
+4. **Step 7, Notion.** Move the row to Drafting, then add the body and the two toggles.
+5. **Step 8, repo.** Move this file to `drafts/`.
+6. **Step 9, `/prompts/`.** Probably none (no code). Skip it unless a role table becomes an artifact.
+7. **Step 10, close the loop.** Move the file to `published/2026-12/`, set `draft: false`, and update the Notion URL and date.
