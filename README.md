@@ -21,6 +21,7 @@ Posts live in stage folders:
 |--------|---------|
 | `src/content/blog/angles/` | Per-episode ore files (`ep-{N}-angles.md`) — never loaded by Astro |
 | `src/content/blog/backlog/` | Freeform ideas / outlines — never loaded by Astro |
+| `src/content/blog/potential/` | Planned posts and series, front matter ready, not drafted yet — never loaded by Astro |
 | `src/content/blog/drafts/` | WIP — keep `draft: true` |
 | `src/content/blog/published/YYYY-MM/` | Live / scheduled — `draft: false`; month folder from the post date |
 
