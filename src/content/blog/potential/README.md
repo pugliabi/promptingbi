@@ -24,4 +24,4 @@ To start writing: move the file to `drafts/` (rename if the date changed, and ke
 | Series | Parts | Dates |
 |---|---|---|
 | The Power BI Pro's AI Learning Path (`power-bi-pro-ai-learning-path`) | 3 | Dec 14, 16, 18, 2026 |
-| AI Enablement (`ai-enablement`) | 5 | Jan 4, 6, 8, 11, 13, 2027 |
+| AI Enablement (`ai-enablement`) | 6 (part 4, *Amnesty, Then Champions*, is drafted separately and has no plan file here) | Jan 4, 6, 8, 11, 13, 15, 2027 |

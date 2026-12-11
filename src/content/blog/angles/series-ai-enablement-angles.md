@@ -1,6 +1,6 @@
 # Series angles: AI Enablement
 
-Step 3 angle map for the five-part series planned in `potential/` (`ai-enablement`). Ore, not the article.
+Step 3 angle map for the six-part series planned in `potential/` (`ai-enablement`). Ore, not the article.
 
 - Primary source: Tommy's own turns in a Dec 10, 2026 client call. The raw transcript is confidential and is **not** in this public repo. It lives in the Project store, and the Notion rows link the private meeting page. This file anonymizes the client completely. "Call L###" cites Tommy's turns by line in the private transcript.
 - Episode support (vocative voting, Tommy only): eps 538, 542, 545, 551, 564, 582.
@@ -18,11 +18,22 @@ Step 3 angle map for the five-part series planned in `potential/` (`ai-enablemen
 | F | Leadership prototyping needs a P2P path. | (none) | Call L493 | Already spent by *AI P2P*. Leftover. |
 | G | Concentrate the risk: plan in one AI, touch data in another. | (dropped) | Client practice, not Tommy's | Dropped per Tommy (Dec 11). |
 | H | Literacy year done, now "so what?" | (dropped) | Mostly the client's program | Dropped. Its one Tommy line (Call L125, BI→AI) moved into D. |
-| I | One makers program instead of a CoE and a champions club | (dropped) | The client's program, and Mike's champion material | Dropped as a part. *Amnesty, Then Champions* (separate post, Notion row exists) remains a noted option next to C. |
+| I | One makers program instead of a CoE and a champions club | (dropped) | The client's program, and Mike's champion material | Dropped as a part. *Amnesty, Then Champions* (separate post, Notion row exists) is part 4, after C (Tommy, Dec 11). It is drafted separately in PR #14, not planned here. |
 
 ## Locked for the series
 
-A → B → C → D → E. B and C are the spine (priority, then demand). A sets the frame and D and E are the proof and the durability. Whether *Amnesty, Then Champions* slots in is still open. It's noted in part 3 and nothing is renumbered.
+A → B → C → *Amnesty, Then Champions* → D → E. B and C are the spine (priority, then demand). A sets the frame, Amnesty turns the people asking into champions, and D and E are the proof and the durability.
+
+| Part | Date | Angle | Post |
+|---|---|---|---|
+| 1 | Jan 4, 2027 | A | Stop Handing Out Chat. Hand Out Assistants. |
+| 2 | Jan 6 | B | Priority Goes to the Pain |
+| 3 | Jan 8 | C | Make Them Ask for It |
+| 4 | Jan 11 | (separate post) | Amnesty, Then Champions (PR #14) |
+| 5 | Jan 13 | D | Measure Assistants the Way We Sold Power BI |
+| 6 | Jan 15 | E | Certified Assistants |
+
+The 18-pivot-table (20 hours to 1) and 25-hours/15-refinements numbers in Call L163–165 and L471–473 are Tommy's hypotheticals (confirmed Dec 11). Use them as illustrative examples, never as a client result.
 
 ## Attribution landmines (do not write as Tommy)
 
