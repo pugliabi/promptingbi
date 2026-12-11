@@ -21,7 +21,7 @@ series:
 
 Notion row: https://app.notion.com/p/433e74c69c1881d8a0afe1b405475918 (Idea) · Angle map: angle C
 
-Next part: "Amnesty, Then Champions" is part 4 (Jan 11, 2027). That post is drafted separately in PR #14 and isn't planned here.
+Next part: "Amnesty, Then Champions" is part 4. It was published early as a standalone on Dec 11, 2026 at `/2026/12/11/amnesty-then-champions/` with `series` part 4 kept in its front matter. The series nav only renders once 2 or more parts are live, so it shows no nav today and picks up the nav automatically when Part 1 publishes. Link it as `/2026/12/11/amnesty-then-champions/` only through the series nav.
 
 ## Hook
 
