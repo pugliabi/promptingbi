@@ -34,6 +34,8 @@ Ore file. Draft later from `transcripts/ep-582.txt`. Do not treat this as the ar
 
 **Update from ep 585 (2026-11-23).** Do not hang the title on "prompt." On 585 Mike draws the line live: a prompt is what you type in the chat. Agent instructions are documentation of the system. Tommy accepts it ("my prompt is literally 'read master sequence'"). Mike's counter there is the one this post has to answer: the code is the documentation, so point an agent at it. Tommy's answer is that the dependencies live outside the file. If 582 and 585 both get drafted, 582 keeps the personal-subscription exit and 585 takes the code-is-documentation fight. See `ep-585-angles.md`.
 
+**Drafted (2026-12-11).** `drafts/2026-12-11-amnesty-then-champions.md` ("Amnesty, Then Champions") uses the hold-tight hook, the anonymized exit story, Kevin or Susan, BI-did-this-once, and the AI CoE/champions close, joined to Mike's 552 amnesty and Tommy's 508 step-up lines. The personal-subscription-exit post above is still open, but it now overlaps heavily; pull from what's left (Thanksgiving story, the temporary-subscription caution, trust/proof).
+
 ## Other angles
 
 ### "Hold Tight" Is the Expensive Answer
