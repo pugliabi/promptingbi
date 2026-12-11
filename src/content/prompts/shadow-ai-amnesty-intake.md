@@ -2,10 +2,10 @@
 title: "Shadow AI Amnesty Intake and Champion Invitation"
 description: "The page I run with someone using AI tools the company never gave them: security first, then what they built, who owns the prompts, and the champion ask."
 category: playbooks
-date: 2026-12-11T09:00:00Z
+date: 2027-01-11T09:00:00Z
 format: markdown
 source:
-  permalink: "2026/12/11/amnesty-then-champions"
+  permalink: "2027/01/11/amnesty-then-champions"
 draft: true
 ---
 
@@ -52,7 +52,7 @@ If yes, the role is 3 jobs:
 3. Overwatch: watch for drift between what individuals do and what the company does.
 
 Accountability: anything they publish has to hold up for everyone else, and it gets validated.
-Backup: <second person> can read and run everything they publish.
+Incentive: <what the company gives them for leading this, written down>
 ```
 
 ## Adapting it
@@ -60,5 +60,5 @@ Backup: <second person> can read and run everything they publish.
 - **Section 1 is a gate.** If company data went into a personal account, the rest of the conversation waits until they're on the company's setup. Do it in the same meeting so the message is "here's the safe version," and the next person still comes forward.
 - **"If you left tomorrow, what would stop working?" is the question that matters most.** It finds the report nobody else can rebuild.
 - **Paste the prompts themselves.** A summary of a prompt is useless to the next person. The actual text is what goes in the library.
-- **The champion invitation is optional.** Some people built one clever thing and want to get back to work. Ask the ones you trust, and ask the whole team who wants to step up.
-- **Backup is required for every champion.** Without a second name, you've built a new single point of failure.
+- **The champion invitation is optional.** Some people built one clever thing and want to get back to work. Look for them across the whole organization, and ask who wants to step up.
+- **Write the incentive down.** A true champion accelerates the work when they know their responsibilities and the company delivers what it promised them. An empty Incentive line is the one to fix first.
