@@ -14,13 +14,14 @@ Astro 5 static blog deployed to GitHub Pages at https://promptingbi.com. Content
 src/content/blog/
   angles/               # per-episode ore, ep-{N}-angles.md — NOT loaded by Astro
   backlog/              # freeform ideas / outlines — NOT loaded by Astro
+  potential/            # planned posts + series, real front matter above a plan — NOT loaded by Astro
   drafts/               # WIP — in collection, keep draft: true (filtered out of site)
   published/            # live (or future-dated scheduled) — draft: false
     YYYY-MM/            # month buckets from the post date, e.g. 2026-08/
 transcripts/            # repo root, ep-{N}.txt — NOT loaded by Astro
 ```
 
-Promote by moving the file: angles or backlog → drafts → `published/YYYY-MM/`. Filename stays `YYYY-MM-DD-slug.md`. Agents: focus on `drafts/` unless asked about angles, backlog, or published. Images stay in `public/images/YYYY/MM/` — do not nest or move them with the post.
+Promote by moving the file: angles or backlog → potential → drafts → `published/YYYY-MM/`. Filename stays `YYYY-MM-DD-slug.md`. A `potential/` file already carries the final front matter (`draft: true`, permalink matching its date, `series` if it's a part) above an outline, hook, sources, suggested internal links and open questions; promoting it is a move into `drafts/`, then the plan gets replaced by the post. Agents: focus on `drafts/` unless asked about angles, backlog, potential, or published. Images stay in `public/images/YYYY/MM/` — do not nest or move them with the post.
 
 ## Creating a new post
 

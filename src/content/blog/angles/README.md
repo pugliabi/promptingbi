@@ -12,4 +12,4 @@ An ore file holds:
 
 When Tommy picks an angle, draft from the ore file plus `transcripts/ep-{N}.txt` into `drafts/` (`npm run new-post` scaffolds there). The ore file stays here afterwards — it is the record of what the episode contained and what was deliberately left on the table.
 
-Freeform article ideas that aren't tied to one episode go in `backlog/`, not here.
+Freeform article ideas that aren't tied to one episode go in `backlog/`, not here. A planned post or series (front matter ready, outline and sources gathered, not drafted) goes in `potential/`.
