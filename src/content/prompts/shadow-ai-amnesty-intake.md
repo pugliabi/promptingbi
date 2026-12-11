@@ -2,11 +2,11 @@
 title: "Shadow AI Amnesty Intake and Champion Invitation"
 description: "The page I run with someone using AI tools the company never gave them: security first, then what they built, who owns the prompts, and the champion ask."
 category: playbooks
-date: 2027-01-11T09:00:00Z
+date: 2026-12-11T09:00:00Z
 format: markdown
 source:
-  permalink: "2027/01/11/amnesty-then-champions"
-draft: true
+  permalink: "2026/12/11/amnesty-then-champions"
+draft: false
 ---
 
 This is the page I'd fill in during the first conversation with someone who's been using an AI tool the company didn't give them. Nobody is in trouble. The goal is to make what they built safe, get it out of their personal account, and find out whether they should lead.

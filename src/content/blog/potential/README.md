@@ -24,4 +24,4 @@ To start writing: move the file to `drafts/` (rename if the date changed, and ke
 | Series | Parts | Dates |
 |---|---|---|
 | The Power BI Pro's AI Learning Path (`power-bi-pro-ai-learning-path`) | 3 | Dec 14, 16, 18, 2026 |
-| AI Enablement (`ai-enablement`) | 6 (part 4, *Amnesty, Then Champions*, is drafted separately and has no plan file here) | Jan 4, 6, 8, 11, 13, 15, 2027 |
+| AI Enablement (`ai-enablement`) | 6 (part 4, *Amnesty, Then Champions*, has no plan file here: published early as a standalone on Dec 11, 2026 at `/2026/12/11/amnesty-then-champions/` with `series` part 4 kept in its front matter. The series nav only renders once 2 or more parts are live, so it shows no nav today and picks up the nav automatically when Part 1 publishes) | Jan 4, 6, 8, 13, 15, 2027 (part 4 live Dec 11, 2026) |

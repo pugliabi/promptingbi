@@ -18,7 +18,7 @@ Step 3 angle map for the six-part series planned in `potential/` (`ai-enablement
 | F | Leadership prototyping needs a P2P path. | (none) | Call L493 | Already spent by *AI P2P*. Leftover. |
 | G | Concentrate the risk: plan in one AI, touch data in another. | (dropped) | Client practice, not Tommy's | Dropped per Tommy (Dec 11). |
 | H | Literacy year done, now "so what?" | (dropped) | Mostly the client's program | Dropped. Its one Tommy line (Call L125, BI→AI) moved into D. |
-| I | One makers program instead of a CoE and a champions club | (dropped) | The client's program, and Mike's champion material | Dropped as a part. *Amnesty, Then Champions* (separate post, Notion row exists) is part 4, after C (Tommy, Dec 11). It is drafted separately in PR #14, not planned here. |
+| I | One makers program instead of a CoE and a champions club | (dropped) | The client's program, and Mike's champion material | Dropped as a part. *Amnesty, Then Champions* (separate post, Notion row exists) is part 4, after C (Tommy, Dec 11). It was drafted separately in PR #14 and is live at `/2026/12/11/amnesty-then-champions/`, not planned here. |
 
 ## Locked for the series
 
@@ -29,7 +29,7 @@ A → B → C → *Amnesty, Then Champions* → D → E. B and C are the spine (
 | 1 | Jan 4, 2027 | A | Stop Handing Out Chat. Hand Out Assistants. |
 | 2 | Jan 6 | B | Priority Goes to the Pain |
 | 3 | Jan 8 | C | Make Them Ask for It |
-| 4 | Jan 11 | (separate post) | Amnesty, Then Champions (PR #14) |
+| 4 | Dec 11, 2026 (live) | (separate post) | Amnesty, Then Champions: published early as a standalone on Dec 11, 2026 at `/2026/12/11/amnesty-then-champions/` with `series` part 4 kept in its front matter. The series nav only renders once 2 or more parts are live, so it shows no nav today and picks up the nav automatically when Part 1 publishes |
 | 5 | Jan 13 | D | Measure Assistants the Way We Sold Power BI |
 | 6 | Jan 15 | E | Certified Assistants |
 

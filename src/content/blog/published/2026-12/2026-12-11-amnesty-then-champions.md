@@ -1,10 +1,10 @@
 ---
 title: "Amnesty, Then Champions: Your Shadow AI Users Are Your Enablement Network"
-date: 2027-01-11T09:00:00Z
-permalink: "2027/01/11/amnesty-then-champions"
+date: 2026-12-11T09:00:00Z
+permalink: "2026/12/11/amnesty-then-champions"
 description: "The people already using AI tools you never gave them are your best AI champions. Bring them back with an amnesty, then let the ones you trust lead."
-featured: /images/2027/01/amnesty-then-champions-banner.png
-draft: true
+featured: /images/2026/12/amnesty-then-champions-banner.png
+draft: false
 series:
   id: ai-enablement
   title: "AI Enablement"
@@ -31,7 +31,7 @@ Say you're a director of BI, and you find out one person on your team has been b
 
 I'd encourage it. And the next step is obvious: go work alongside them. That person just told you who your first AI champion is.
 
-![On the left, four solid figures each working alone at a laptop, linked only by faint dotted lines. Flowing lines carry them right to a circle of five figures at laptops seated around a shared bookshelf of documents and a small rising bar chart](/images/2027/01/amnesty-then-champions-banner.png)
+![On the left, four solid figures each working alone at a laptop, linked only by faint dotted lines. Flowing lines carry them right to a circle of five figures at laptops seated around a shared bookshelf of documents and a small rising bar chart](/images/2026/12/amnesty-then-champions-banner.png)
 
 Here's my position. **The people already using AI without permission are your best enablement network.** Bring them back with an amnesty, get what they built out of their personal accounts, and then let the ones you trust lead.
 
@@ -55,7 +55,7 @@ Shadow AI gives you the same view. The prompts and skills people built on their 
 
 That's why I think people who've been in data the longest are the most set up for what an AI rollout looks like. That Venn diagram overlaps a lot more than people think.
 
-![Scattered personal laptops and loose chart cards on the left, each with a dotted path curving back to one governed folder with a check-mark shield at the center. Clean flowing lines carry it right into three tidy report pages](/images/2027/01/amnesty-then-champions-bring-back.png)
+![Scattered personal laptops and loose chart cards on the left, each with a dotted path curving back to one governed folder with a check-mark shield at the center. Clean flowing lines carry it right into three tidy report pages](/images/2026/12/amnesty-then-champions-bring-back.png)
 
 ## Run the amnesty
 
@@ -65,7 +65,7 @@ Security comes first in that conversation. If company data has been going into a
 
 Then ask the questions nobody's asking yet. What prompts did you use? Do you even know what a skill is? If you leave, do we lose all of it? Who owns the prompts a team member wrote on their own personal subscription?
 
-That last question is the one that keeps me up. Years ago I worked with a great guy who left very suddenly. His report was on the service, but nobody could download it, because he'd done some XMLA work on it. Someone on our team had to recreate every bookmark, step by step. The AI version goes like this: the marketing pamphlets were great, but Kevin or Susan left, and guess what? We can't make them anymore.
+That last question is the one that keeps me up. Years ago I worked with a great guy who left suddenly. His report was on the service, but nobody could download it, because he'd done some XMLA work on it. Someone on our team had to recreate every bookmark, step by step. The AI version goes like this: the marketing pamphlets were great, but Kevin or Susan left, and guess what? We can't make them anymore.
 
 So the amnesty has one deliverable. **What they built gets written down and moved somewhere the team can reach it.** This is the slice of the intake page I'd use in that first conversation:
 
@@ -92,7 +92,7 @@ Nobody is in trouble. We're here to make what you built safe and shareable.
 
 The full version, with the move-the-work checklist and the champion invitation, is in the prompts library.
 
-![Three people on the left each holding up a document page. Dotted lines carry the pages right through a shield-shaped checkpoint and into one shared folder standing next to a bookshelf](/images/2027/01/amnesty-then-champions-intake.png)
+![Three people on the left each holding up a document page. Dotted lines carry the pages right through a shield-shaped checkpoint and into one shared folder standing next to a bookshelf](/images/2026/12/amnesty-then-champions-intake.png)
 
 ## Pick champions you trust, then let them shine
 
@@ -106,7 +106,7 @@ There's a fine line, though, between rewarding people and holding them accountab
 
 Leaders count too. When a leader shows up with a dashboard they prototyped in ChatGPT, that's a shadow AI user doing half your discovery for you. I wrote about why BI teams should [ask leadership for that wireframe](/2026/11/13/leadership-builds-the-wireframe/).
 
-## Give champions a real job
+## Give champions 3 jobs
 
 A champion with a title and nothing to do is the person everyone pings. Give them work.
 
@@ -118,7 +118,7 @@ A champion with a title and nothing to do is the person everyone pings. Give the
 
 Put those 3 jobs together and you've got an AI center of excellence, the same shape as the Power BI one: AI champions, shared prompts, training, and process. If you're worried it gets bigger without getting better, I wrote about that in [AI Made Your Center of Excellence Bigger. Did It Get Better?](/2026/08/24/ai-coe-better-not-bigger/)
 
-![One solid figure at the center of a hub, connected by flowing lines to five small groups of people around it. A document flows from the central figure right into a full bookshelf](/images/2027/01/amnesty-then-champions-hub.png)
+![One solid figure at the center of a hub, connected by flowing lines to five small groups of people around it. A document flows from the central figure right into a full bookshelf](/images/2026/12/amnesty-then-champions-hub.png)
 
 ## Champions accelerate when the incentives are clear
 
