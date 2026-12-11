@@ -143,9 +143,9 @@ Start to finish, I'd run it like this:
 ## Takeaways
 
 - People using AI tools you never gave them found the value on their own. They're your best champion candidates.
-- "Hold tight" has a cost, paid in frustrated people and in work you can't see.
+- "Hold tight" has a cost, paid in disgruntled employees and in work you can't see.
 - Run an amnesty: security first, then ask what they built and who owns the prompts.
-- Look across the whole organization for champions you trust, and give them a real opportunity with accountability attached.
+- Look across the whole organization for champions you trust, and give them an opportunity with accountability attached.
 - Give champions 3 jobs: publish, train, and keep everyone moving the same direction.
 - A true champion accelerates when they know their responsibilities and the company delivers the incentives.
 

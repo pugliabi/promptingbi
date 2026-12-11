@@ -59,6 +59,6 @@ Incentive: <what the company gives them for leading this, written down>
 
 - **Section 1 is a gate.** If company data went into a personal account, the rest of the conversation waits until they're on the company's setup. Do it in the same meeting so the message is "here's the safe version," and the next person still comes forward.
 - **"If you left tomorrow, what would stop working?" is the question that matters most.** It finds the report nobody else can rebuild.
-- **Paste the prompts themselves.** A summary of a prompt is useless to the next person. The actual text is what goes in the library.
-- **The champion invitation is optional.** Some people built one clever thing and want to get back to work. Look for them across the whole organization, and ask who wants to step up.
+- **Paste the prompts themselves.** The next person needs the exact words, so the full text goes in the library.
+- **The champion invitation is optional.** Some people built one clever thing and want to get back to work. Look for champions across the whole organization, and ask who wants to step up.
 - **Write the incentive down.** A true champion accelerates the work when they know their responsibilities and the company delivers what it promised them. An empty Incentive line is the one to fix first.
