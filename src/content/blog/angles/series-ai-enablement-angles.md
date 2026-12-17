@@ -27,13 +27,15 @@ A → B → C → *Amnesty, Then Champions* → D → E. B and C are the spine (
 | Part | Date | Angle | Post |
 |---|---|---|---|
 | 1 | Dec 15, 2026 (live; pulled forward from Jan 4 by Tommy) | A | Stop Handing Out Chat. Hand Out Assistants. |
-| 2 | Jan 6 | B | Priority Goes to the Pain |
-| 3 | Jan 8 | C | Make Them Ask for It |
+| 2 | Dec 17, 2026 (live; pulled forward from Jan 6) | B | Priority Goes to the Pain |
+| 3 | Dec 21, 2026 (drafted; pulled forward from Jan 8) | C | Make Them Ask for It |
 | 4 | Dec 11, 2026 (live) | (separate post) | Amnesty, Then Champions: published early as a standalone on Dec 11, 2026 at `/2026/12/11/amnesty-then-champions/` with `series` part 4 kept in its front matter. The series nav only renders once 2 or more parts are live, so it shows no nav today and picks up the nav automatically when Part 1 publishes |
-| 5 | Jan 13 | D | Measure Assistants the Way We Sold Power BI |
-| 6 | Jan 15 | E | Certified Assistants |
+| 5 | Dec 24, 2026 (drafted; pulled forward from Jan 13) | D | Measure Assistants the Way We Sold Power BI |
+| 6 | Dec 28, 2026 (drafted; pulled forward from Jan 15) | E | Certified Assistants Belong to the Company |
 
 **Part 1 published Dec 15, 2026** (`published/2026-12/2026-12-15-hand-out-assistants-not-chat.md`). Spent there, so later parts should reference it rather than re-tell it: the "we gave everyone Copilot" / vacation-planning hook, "does it go into existing work streams or add work on top", the open-chat vs locked-down in-between, "automate your task" vs "give you a new assistant", the Monday Excel file, the ep 542 quota report ("message Tommy"), micro vs macro agents (Tommy's morning brief, weekly status, meeting review agents), the generic small-team setup (shared workspace, shared skills plus router, scoped access, approval before write, hand-off success measure; Tommy cut the live-engagement reference, so don't name or describe that engagement in later parts either), the Interoperable Context letter, and the ep 582 prompt-ownership line. Still unspent for parts 2 and 5: the biggest-pain-points question and the 18-pivot-table example. Part 1 teases part 2 ("which team goes next") without a link.
+
+**Parts 2, 3, 5, 6 drafted Dec 15, 2026** (all in `drafts/`, images in place, build clean). Spent across them, so don't re-tell: the spell-check trap, five a year, the 15-hours-a-month bar and the ep 551 audit-log threshold story, saying no to a team's own Copilot agent (Part 2); show-then-pitch, the 5-question pitch form, the ep 538 L85 stand-up ticket-vetting pitch, garage hours (Part 3); the 18-pivot-table / 20-to-1 math, the $60/hour worked table, the quarterly roll-up line, ep 582 L164 "face of the data and the business" (Part 5); ep 538 L83/L87 consistent standard (report template, discoveries, SOWs), the 6-item certification checklist, same brain, the intern test (Part 6). ep 582 L166 ("most set up", Venn diagram) was already spent in Part 4.
 
 The 18-pivot-table (20 hours to 1) and 25-hours/15-refinements numbers in Call L163–165 and L471–473 are Tommy's hypotheticals (confirmed Dec 11). Use them as illustrative examples, never as a client result.
 
