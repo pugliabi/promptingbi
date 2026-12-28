@@ -36,7 +36,7 @@ That's the order I gave them in. I saved my favorite for last.
 
 ![Three open gift boxes growing in size from left to right: the first holds document cards, the second holds connected robot nodes and a line chart, and the third, solid teal, opens into a bar chart, a dot plot, and a radar chart](/images/2026/12/three-fabric-gifts-banner.jpg)
 
-## Gift one: the DiCarlo Skill Pack
+## DiCarlo Skill Pack
 
 If you've talked to Mike for more than ten minutes, you've heard his greatest hits. Don't ask the data, build the report. Command line first. Stop copying all of production into test. He's right, and I have the transcripts to prove how often he says it.
 
@@ -46,9 +46,7 @@ So I took a year of Mike's opinions and turned them into **skills**. I've said p
 
 There are 42 of them, in seven sections: reports and visuals, semantic models, Fabric as a backend, data engineering, governance, working with agents, and two just for the show. The README lists what each skill does, one thing you could type to set it off, and the episodes where the idea came from.
 
-Why 42? It's the answer to everything. Obviously.
-
-### The ones I'd open first
+### Some of the main skill highlights
 
 **`dont-ask-build`** is my favorite, because it's the most Mike thing in the pack. Ask an agent "what were sales last month?" and most of them hand you a number. This one points you to the report that already answers it, or builds the measure and visual that will. Here's how the skill opens:
 
@@ -90,12 +88,6 @@ Then there are two that have nothing to do with Fabric, and I'd install them any
 - **`session-harvester`** asks what you learned at the end of a session and proposes changes to your skills. I'm bringing this one into my Notion setup.
 - **`skill-test-bed`** gives a skill test cases, then runs them with the skill and without it. You find out whether the skill helped.
 
-### Did I test them?
-
-Some of them. 25 of the 42 have been through a full round so far, each case run with the skill and without it. On its main conversion case, `dataflow-to-notebook` passed 6 of 6 checks, against 2 of 6 for the same agent without the skill. `session-harvester` showed no lift at all when you ask for a harvest outright, so that one needs a harder test.
-
-I wrote the checks myself, each case ran once, and nothing ran against a live tenant. All of it is in the [test results](https://github.com/pugliabi/dicarlo-skill-pack/blob/main/docs/test-results.md), including the skills that didn't help. The other 17 have test cases waiting to be run.
-
 Install one:
 
 ```bash
@@ -104,13 +96,13 @@ npx skills add pugliabi/dicarlo-skill-pack --skill dont-ask-build
 
 You can swap in `--all`, but I wouldn't start there. Your agent reads every installed skill's description at the start of every session, and 42 new ones can crowd out the skills you already rely on. Pick three.
 
-## Gift two: Agent Ops for Fabric
+## Agent Ops for Fabric
 
-Microsoft measures everything by monthly active users. Excel, Word, Power BI, all of it. This year Mike started asking about **monthly active agents**.
+Microsoft measures everything by monthly active users. Excel, Word, Power BI, all of it. Mike originally came up with the idea of **monthly active agents** on [episode 567](https://www.youtube.com/watch?v=caiTPz9yaVI), and he's kept bringing it up since.
 
 Agents may already be building notebooks and reading semantic models in your tenant. Do you know how many, or which ones? I'd bet most admins don't.
 
-Mike came up with the metric. I built him the thing that measures it.
+I thought it needed to exist, so I built it.
 
 <figure>
   <video controls preload="metadata" playsinline poster="/images/2026/12/three-fabric-gifts-agent-ops-tour-poster.jpg" style="width:100%;height:auto;border-radius:6px" aria-label="Captioned, silent tour of Agent Ops for Fabric: what monthly active agents means, the guided install, and each tab of the app">
@@ -153,9 +145,9 @@ cd fabric-agent-ops
 python install.py
 ```
 
-It asks its questions up front, and then the install takes about five minutes. There's a full command line as well, because Mike won't use a tool without one. That's `cli-first` from gift one, so the gifts snap together like Legos.
+It asks its questions up front, and then the install takes about five minutes. There's a full command line as well, because Mike won't use a tool without one. That's `cli-first` from the skill pack, so the two snap together like Legos.
 
-## Gift three: Power BI Visual Forge
+## Power BI Visual Forge
 
 This is the one I'm most proud of.
 
@@ -243,7 +235,6 @@ Pick the one that matches your problem:
 ## Takeaways
 
 - **A strong opinion makes a good skill.** If someone on your team repeats the same advice every week, write it down where an agent can read it.
-- **Test your skills with and without.** Some of mine helped a lot. At least one showed no lift, and I only know that because I checked.
 - **Count your agents.** Monthly active users can't tell you what's building things in your tenant.
 - **Give every agent its own identity.** You can't measure or govern what's hiding behind your login.
 - **You can build a custom visual without being a developer.** Describe it or draw it.
