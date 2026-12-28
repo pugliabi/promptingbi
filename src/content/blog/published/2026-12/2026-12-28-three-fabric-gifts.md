@@ -1,7 +1,7 @@
 ---
 title: "Three Fabric Gifts I Built for Mike Carlo (and for You)"
-date: 2026-12-29T09:00:00Z
-permalink: "2026/12/29/three-fabric-gifts"
+date: 2026-12-28T09:00:00Z
+permalink: "2026/12/28/three-fabric-gifts"
 description: "42 agent skills for Fabric and Power BI, a monthly active agents tracker for your tenant, and an app that builds custom visuals from a sentence or a sketch."
 featured: /images/2026/12/three-fabric-gifts-banner.jpg
 draft: false
