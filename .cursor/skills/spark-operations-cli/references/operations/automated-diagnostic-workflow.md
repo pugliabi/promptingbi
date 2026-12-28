@@ -1,6 +1,6 @@
 # Automated Diagnostic Workflow — Reference
 
-Companion to the compact summary in [SKILL.md § Automated Diagnostic Workflow](../SKILL.md#automated-diagnostic-workflow). This reference holds the verbose procedure, edge-case fallbacks, retention details, and report templates.
+Companion to the compact summary in [SKILL.md § Automated Diagnostic Workflow](../../SKILL.md#automated-diagnostic-workflow). This reference holds the verbose procedure, edge-case fallbacks, retention details, and report templates.
 
 ---
 
@@ -98,9 +98,17 @@ To diagnose this session, I need the **notebook name or ID** it belongs to.
 ```
 
 **2. Search pipeline runs** (if user confirms pipeline origin or workspace has pipelines):
-Iterate pipelines → `GET /items/$pipelineId/jobs/instances?limit=5` → for Failed runs, `queryActivityRuns` to find sessionId match. Returns `output.result.error.{ename, evalue, traceback[]}` — richest error data available.
+Iterate pipelines → `GET /items/$pipelineId/jobs/instances` → follow all
+`continuationToken` pages (or the service's continuation URI), carrying the skill
+telemetry header on every request. Combine `value` arrays, sort by `startTimeUtc`
+descending, and select recent Failed runs client-side before using
+`queryActivityRuns` to find a sessionId match. Returns
+`output.result.error.{ename, evalue, traceback[]}` — richest error data available.
 
-**3. Check Job Instance API** — `GET /items/$notebookId/jobs/instances?limit=5` for high-level `failureReason` (longer retention than Spark Monitoring APIs).
+**3. Check Job Instance API** — `GET /items/$notebookId/jobs/instances` for high-level
+`failureReason` (longer retention than Spark Monitoring APIs). Collect continuation
+pages before sorting/filtering or selecting the latest five client-side. The API
+does not document `limit`; a partial/latest-N view cannot prove no history exists.
 
 **4. Construct Notebook Snapshot URL** for manual cell-level inspection:
 ```text
@@ -154,18 +162,22 @@ The Fabric UI retains notebook snapshots **much longer** than Spark Monitoring A
 
 ## Step 3 — Failure Analysis
 
-**Error API priority** — query in this order, stop when root cause is clear:
-1. **Spark Advisor** (`/advice`) — automated root-cause with fix recommendations
-2. **Driver stderr** (`/logs?type=driver&fileName=stderr&isDownload=true`) — raw exception stack traces
-3. **Job Instance** (`/jobs/instances/{id}`) — high-level `failureReason`
+**Error API priority** — query in this order and stop at the first specific root cause:
+1. **Job Instance** (`/jobs/instances/{id}`) — use the `failureReason` already retrieved during discovery when it is non-empty and actionable
+2. **Spark Advisor** (`/advice`) — use when the job-instance reason is absent or generic
+3. **Driver stderr** (`/logs?type=driver&fileName=stderr&isDownload=true`) — use only when both earlier sources remain inconclusive
 4. **Executor logs** (`/logs?type=executor&meta=true`) — per-executor OOM / `ExecutorLostFailure`
 5. **Livy log** (`/logs?type=livy`) — startup errors, library packaging failures
 6. **Resource Usage** (`/resourceUsage`) — `capacityExceeded`, task limit exhaustion
 7. **Notebook Snapshot URL** (manual) — all APIs expired, see [Step 1b](#step-1b--fallback-session-not-found--data-expired)
 
+Request each documented log URL once. Do not try alternate escaping, download formats,
+or gzip/deflate/ZIP decoding when a log request fails; report the unavailable source and
+continue with the next documented evidence source.
+
 > For **pipeline runs**, `queryActivityRuns` (Step P2 in [pipeline-diagnosis.md](pipeline-diagnosis.md)) is the richest single source — returns `output.result.error.{ename, evalue, traceback[]}` with cell/line numbers.
 
-All API paths follow the pattern: `$FABRIC_API_URL/workspaces/$workspaceId/<itemTypePath>/$itemId/livySessions/$livyId/applications/$appId/<endpoint>` — see [SPARK-MONITORING-CORE.md](../../../common/SPARK-MONITORING-CORE.md) for full specs.
+All API paths follow the pattern: `$FABRIC_API_URL/workspaces/$workspaceId/<itemTypePath>/$itemId/livySessions/$livyId/applications/$appId/<endpoint>` — see [SPARK-MONITORING-CORE.md](../../../../common/SPARK-MONITORING-CORE.md) for full specs.
 
 **Auto-classify** errors by matching log content against the [Quick Reference Table](job-diagnostics.md#quick-reference-table).
 
@@ -173,7 +185,7 @@ All API paths follow the pattern: `$FABRIC_API_URL/workspaces/$workspaceId/<item
 
 ## Step 4 — Performance Analysis
 
-Query `/stages` and `/allexecutors` endpoints (see [SPARK-MONITORING-CORE.md § Open-Source Spark History Server APIs](../../../common/SPARK-MONITORING-CORE.md#open-source-spark-history-server-apis)).
+Query `/stages` and `/allexecutors` endpoints (see [SPARK-MONITORING-CORE.md § Open-Source Spark History Server APIs](../../../../common/SPARK-MONITORING-CORE.md#open-source-spark-history-server-apis)).
 
 **Auto-flag** using [Detection Thresholds](performance-patterns.md#detection-thresholds):
 - Data skew: `max/median task duration > 3×`
@@ -186,7 +198,7 @@ Query `/stages` and `/allexecutors` endpoints (see [SPARK-MONITORING-CORE.md § 
 
 ## Step 5 — Resource Utilization
 
-Query `/resourceUsage` endpoint (see [SPARK-MONITORING-CORE.md § Resource Usage API](../../../common/SPARK-MONITORING-CORE.md#resource-usage-api)). Extract `coreEfficiency`, `idleTime`, `duration`.
+Query `/resourceUsage` endpoint (see [SPARK-MONITORING-CORE.md § Resource Usage API](../../../../common/SPARK-MONITORING-CORE.md#resource-usage-api)). Extract `coreEfficiency`, `idleTime`, `duration`.
 
 **Auto-flag:**
 - `coreEfficiency < 0.3` → HIGH (underutilized)

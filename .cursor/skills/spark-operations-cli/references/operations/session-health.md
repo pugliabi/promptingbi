@@ -55,7 +55,7 @@ Sessions that remain idle consume capacity units even when unused. Zombie sessio
 
 ### List All Sessions with State
 
-> **Workspace-level listing**: To list Spark applications across an entire workspace (not just one lakehouse), use the [Workspace and Item-Level Session Listing](../../../common/SPARK-MONITORING-CORE.md#workspace-and-item-level-session-listing) API which supports filtering by time range, submitter, and application state.
+> **Workspace-level listing**: To list Spark applications across an entire workspace (not just one lakehouse), use the [Workspace and Item-Level Session Listing](../../../../common/SPARK-MONITORING-CORE.md#workspace-and-item-level-session-listing) API which supports filtering by time range, submitter, and application state.
 
 ```bash
 # Get all sessions for a specific lakehouse

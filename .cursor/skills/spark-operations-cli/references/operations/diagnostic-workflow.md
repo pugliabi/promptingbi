@@ -2,7 +2,7 @@
 
 ## Manual CLI Recipes
 
-The following recipes are for ad-hoc manual use. The [automated workflow](../SKILL.md#automated-diagnostic-workflow) is preferred for most users.
+The following recipes are for ad-hoc manual use. The [automated workflow](../../SKILL.md#automated-diagnostic-workflow) is preferred for most users.
 
 ### Diagnose a Failed Notebook Run
 
@@ -16,18 +16,24 @@ notebookId=$(az rest --method get --resource "$FABRIC_RESOURCE_SCOPE" \
   --url "$FABRIC_API_URL/workspaces/$workspaceId/items?type=Notebook" \
   --query "value[?displayName=='MyNotebook'].id" --output tsv)
 
-# 2. Get recent job instances
+# 2. Retrieve the first page without discarding continuation metadata
 az rest --method get --resource "$FABRIC_RESOURCE_SCOPE" \
-  --url "$FABRIC_API_URL/workspaces/$workspaceId/items/$notebookId/jobs/instances?limit=5" \
-  --query "value[].{id:id, status:status, start:startTimeUtc, end:endTimeUtc, failureReason:failureReason}" \
-  --output table
+  --url "$FABRIC_API_URL/workspaces/$workspaceId/items/$notebookId/jobs/instances" \
+  --output json
 
-# 3. Get details of the failed instance
+# 3. After collecting all pages and selecting the failed instance, get its details
 jobInstanceId="<from-above>"
 az rest --method get --resource "$FABRIC_RESOURCE_SCOPE" \
   --url "$FABRIC_API_URL/workspaces/$workspaceId/items/$notebookId/jobs/instances/$jobInstanceId" \
   --output json
 ```
+
+For step 2, the documented list API supports `continuationToken`, not `limit`.
+Follow each continuation token (URL-encoded) or the service-provided continuation
+URI, carrying `x-ms-fabric-skill: spark-cli` on every request. Combine all `value`
+arrays, sort by `startTimeUtc` descending, then select the latest five or filter
+failures client-side. Preserve complete page receipts: a truncated or filtered
+view is not proof of empty history, and retained history is not unlimited.
 
 ### Check Livy Session Health
 
@@ -85,7 +91,7 @@ This skill provides two diagnostic tiers. Always start with **Tier 1**. Escalate
 Uses Fabric Spark Monitoring REST APIs (via `az rest`) to pull session data, failed jobs, slowest stages, Spark Advisor findings, and driver logs. Fast; no download; no active session required.
 
 **Workflow:**
-1. **Find the session** — List Livy sessions for the notebook/SJD (see [Monitoring Workflow](../../common/SPARK-MONITORING-CORE.md#diagnostic-workflow-using-monitoring-apis))
+1. **Find the session** — List Livy sessions for the notebook/SJD (see [Monitoring Workflow](../../../../common/SPARK-MONITORING-CORE.md#diagnostic-workflow-using-monitoring-apis))
 2. **Check Advisor** — Query the Spark Advisor API for automated root-cause detection
 3. **Failure analysis** — If job failed, inspect failed jobs/stages, read driver/executor logs
 4. **Performance analysis** — Check stage metrics, executor utilization, resource usage
