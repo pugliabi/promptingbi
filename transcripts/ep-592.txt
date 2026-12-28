@@ -1,0 +1,831 @@
+Title: Secret Santa - Ep.592 - Power BI tips
+Episode: 592
+Channel: Power BI Tips
+Uploaded: 20261224   Duration: 1:05:51
+Source: local audio (592.mp3)
+URL: https://www.youtube.com/watch?v=TRoO3cZegEU
+Captions: whisper large-v3-turbo (en)  [auto-generated: no speaker labels, expect transcription errors]
+Fetched: 2026-12-28
+------------------------------------------------------------------------
+
+[00:03] Explicit Measures, pump it up, be it high. Tommy and Mike lighting up the sky. Dance to the day, the laughs in the mix. Fabric and AI get your fix. Explicit Measures, drop the...
+[00:28] Hello, everyone, and welcome back to the Explicit Measures podcast. Merry Christmas, everyone.
+[00:32] Merry Christmas.
+[00:34] This is our holiday episode. This actually falls on, I think we're doing Christmas Eve on this one. So this is a pre-recorded episode. Tommy and I are not getting up early on Christmas Eve to record an episode.
+[00:45] cooking right now in real life i'm cooking literally actually not like what the kids say
+[00:50] tommy's actually cooking uh you you have you have quite i have never seen someone with a more
+[00:56] elaborate uh christmas holiday tradition than tommy as you describe it to me i've never i've
+[01:01] never experienced your holiday tradition but tommy but rumor has it that you are a mad chef in the
+[01:07] kitchen all day every day throughout the christmas holiday season yes for those new people uh the
+[01:13] italian background the feast of the seven fishes if you've never heard of it you need to check it
+[01:18] out if you like fish even though none of them are actually technically fish they're all really
+[01:22] crustaceans but that's fine they all got a shell on it it's from the sea it's from the sea it's
+[01:27] yeah it's water-based so to speak uh water-based dinners amazing uh so yeah i'm probably right now
+[01:35] what are all the crustaceans that is is on your plates for this this holiday okay and uh shrimp
+[01:41] scallops lobster mussels clams uh squid and octopus that's so many things tommy it's like
+[01:50] a seafood restaurant yeah it smells like it too so with a lot of garlic yeah so right now if is
+[01:56] if we're in the morning i'm probably prepping this calamari and taking out the uh deshelling
+[02:03] this the shrimp so that's probably what i'm doing right now before the craziness of when
+[02:07] dinner actually starts insane tommy tommy you're you're just going crazy with this okay exciting
+[02:15] all right good so this episode is one of our special episodes we we take some time um some
+[02:21] of us more than others uh to to build out a a christmas list we basically gift each other
+[02:27] presents back and forth and we do like we volley this back and forth we've been doing this for
+[02:30] years all around this christmas time frame so um you know tommy and i listen to our each other's
+[02:35] pain points we talk about what's what's painful what's that we don't like to do and we build
+[02:39] gifts for each other and then we give them to each other now these are all gifts that are like
+[02:43] in the vein of like data related products and in the past in the past whenever tommy and i would
+[02:51] build things like this we would do a lot of these builds with um just ideas just coming up with
+[02:58] nice if would it be a nice if it's kind of like a what if scenario well right this year might be
+[03:04] slightly different it could go really well this could go really bad so we're gonna see how this
+[03:07] plays out this is also a audio only podcast this is not one you have to watch so tommy and i will
+[03:13] try to react and and and wow ourselves with our presents so tommy and i have spent some
+[03:18] we we have donated some of our money to claude and astra and codex and grok bots and we we have
+[03:27] chewed on some tokens in lieu of christmas because i think this year we're challenging
+[03:33] ourselves to actually build a real web app or an application something that we can physically give
+[03:40] each other and say here's one of we made a commitment for one thing tommy i think you
+[03:43] might have gone overboard here but we have at least one physical gift that we're going to give
+[03:48] each other with an app to each other and try and make these ideas become somewhat of a reality
+[03:53] yeah and i think that's that's been the biggest thing so like he's to to your point we've been
+[03:57] doing this since we started the podcast yeah and it was always like wouldn't it be cool you could
+[04:02] do this thing imagine if yes i think this year we're like i mean shoot half those ideas if we
+[04:08] went back we could probably build so i yeah that was part of the challenge like let's actually
+[04:13] because it we're capable now try to build something that we can actually truly manifest
+[04:19] and give the other person and as always what we like to do is we give each other three gifts and
+[04:26] it's a keep it store it re-gift it and also we rank them as well like how much do you like it
+[04:33] from a one to seven as well so again we're a measurement podcast at the end of the day so
+[04:39] and with that in mind mike i'm really excited i've never been more excited for the gifts
+[04:45] not just because um you know not just because i think this year is i really think i'm going to
+[04:52] wow you with some of these and maybe i used all my fable 5.2 in a day or two days i don't know
+[05:00] i'm not going to say for sure kind of thing for for a given budget but i i think for you and i
+[05:06] what i love about this day is we we take what again how well we listened over the last year
+[05:12] um and what what would actually be helpful for you what would be useful for you on your day-to-day
+[05:19] what you have talked to me about and let's see where we can go with that so anything else or
+[05:25] do you want to begin the festivities we can i say we i say we go ahead and jump in and begin i'm
+[05:30] going to um graciously let tommy go first because i think he's got better stuff to share anyways
+[05:34] this is going to probably do just crush me in this one but anyways tommy i would love it if
+[05:40] you would go first and kind of give me okay what's what's the scenario i wish i had some actually
+[05:44] song sound I kind of like um I I haven't been able to get those working again so yeah set us
+[05:51] up let's start let's start with one of my favorite things near to dear to me is skills
+[05:55] I've talked about how important skills are and I mean they are the essential ingredient to
+[06:01] making agents work fabric your applications your taxes whatever it may be and I thought about all
+[06:08] the things that you've talked about this year and I already have the transcripts already you
+[06:13] out if a great website that you can search for anything and i thought what if i took a lot of
+[06:19] things that i've heard over and over and over from you and not just for yourself but these are
+[06:25] especially for you but for the world having something that's really just a pack of skills
+[06:31] so i'm going to send this to you right now and i present to you what i call the decarlo skill pack
+[06:37] oh boy all right what we have here Tommy has sent me a github link so he's going to explain
+[06:43] that this is all going to be on the episode descriptions yeah so what I've what you have
+[06:48] available to you now Mike is from the year 2026 all the things that I've heard you repeat over
+[06:53] and over again is a set of 42 Asian skills for Microsoft Fabric and Power BI work you can install
+[07:01] them at once or you can choose the ones that you want and we have skills that are based on reports
+[07:06] and visuals semantic model and aussie fabric as a back end data engineering deployment governance
+[07:12] working with agents and actually things too fun ones for the show and these are all you're going
+[07:17] to notice as you scroll through these mike these are all skills and the name of the skills are
+[07:22] things that you've said on the podcast and i'm just taking your t-shirts basically and i made
+[07:27] out a skill out of them so to speak so for example uh one of the my favorite ones is don't ask build
+[07:34] uh where you can actually answer a data question by point of the report and already answers it or
+[07:40] by building the measure you also have one i created called the report grill me this actually
+[07:45] will interview you and you actually you just talked about this too but the report owner
+[07:50] answers one question why certain things exist in the report and it's based on the map pocob skill
+[07:55] but it's really based for power bi reports oh you can actually build a slide out menu from book
+[08:01] using bookmarks it will do it for you it's a skill that actually builds a slide out menu
+[08:05] fly wait hold on so this is so this would be a skill i would use with my agent when i'm working
+[08:09] on a pbip project yep and then like build a fly out menu okay that's pretty cool yeah and maybe
+[08:17] you want to you want to print it out you know people eventually want pageant they still exist
+[08:22] well you can use paginated report build uh that can actually take from a semantic model and with
+[08:28] the planning description and then renders the appaginated report or let's go to the semantic
+[08:35] model and aussie the second section here you can actually convert an open semantic interchange the
+[08:41] appagio autie into a power bi semantic model i know you've already been building this but there's
+[08:45] a skill here involved um you can actually assemble from a focus model chosen measures and tables
+[08:52] and put everything in that they need is we call it the model shopping cart
+[08:56] um i took your model viewer idea and turn model files and self-contained html page showing tables
+[09:02] and measures so you can oh i like this one this is like this is an incredibly large gift tommy this
+[09:09] is this is like um this is normally in the past we would have like one of these skills be like
+[09:15] the entire yeah exactly in the past can i also say though too and i don't want to talk about
+[09:22] my other gifs yet but i'm giving you the geese from least the most impressive okay all right so
+[09:27] we're just i'm already impressed yeah and tommy so for those of you who are listening online tommy
+[09:32] has not only so this is a github repo the github repo will be linked in the description of this
+[09:37] video we'll make sure we put it there yes um as part of the gifs um and in this tommy's literally
+[09:42] there is multiple sections of skills and tommy the impressive part here is you've called out by
+[09:49] episode number yep where you talked about it where i talked about this feature and it literally it
+[09:55] says um try saying that so the skill has what it does and then it says this is great this is great
+[10:00] i'm like i'm excited about this one go to go to fabric as a back end for me go to the fabric as a
+[10:05] back end we've talked a lot about this one too yes so we actually i have five skills here i think
+[10:11] you'll like here the form to fabric in the webhook inbox skills here so why don't you read those you
+[10:17] Tell me which one's sticking out to you here.
+[10:20] All right.
+[10:20] So form to fabric is another skill.
+[10:22] This builds a styled form whose submissions write straight to a fabric SQL database with
+[10:27] the protections from the public form needs.
+[10:31] So, hey, I want to build a mailbag from this site and send all the data to fabric.
+[10:34] Like that's, that's literally what we're trying to do.
+[10:36] Yeah.
+[10:37] Love this.
+[10:38] This is definitely a thing that we should be building.
+[10:40] I feel like this is a real need.
+[10:43] how do you get public data into a fabric rayfin sql database because that's just how things should
+[10:48] be working and then the other one you have here is webhook inbox builds one inbox that receives
+[10:54] webhooks from third-party tools and lands them safely in fabric with a signature check duplicate
+[11:01] handling and a replay so our ticketing tool sends webhooks land them in our lake house this is a
+[11:08] This is a major gap, in my opinion.
+[11:10] Like, this is a thing that doesn't exist today.
+[11:13] And there is no easily integration
+[11:16] between some other system and what this is.
+[11:18] I'm actually, I'm going to have to like look
+[11:19] in this one really, really quickly
+[11:21] as the webhook inbox
+[11:22] and see what this skill actually does
+[11:24] because you can't build this in Fabric.
+[11:27] There is no ability for you to catch webhooks
+[11:29] inside Fabric currently.
+[11:32] You actually have to build a Azure function to do this.
+[11:35] So I'll have to see how the architecture
+[11:37] plays out with this one.
+[11:38] and we'll see what it does.
+[11:40] Awesome.
+[11:41] Well, if you scroll down a little more
+[11:42] and then we'll get going,
+[11:44] but if you go to the data engineering deployment,
+[11:47] I'm going to just highlight a few more
+[11:49] that I think are just going to be important for you
+[11:50] based on things, honestly,
+[11:51] that I've heard forever.
+[11:53] If you go to data engineering deployment,
+[11:55] there's a quick skill here
+[11:56] to turn a data flow into a notebook.
+[11:59] Data flow to notebook.
+[12:01] And then if you go down there, yeah.
+[12:03] I think that's, I think that actually,
+[12:05] to be honest, Tommy,
+[12:06] I've actually been thinking about this one
+[12:07] as a, how would I do that?
+[12:09] I think it would be very easy.
+[12:10] Like I have a lot of users who've built data flows
+[12:12] and what if, just spitball in here as we think about,
+[12:16] this is a great idea, I love it by the way.
+[12:18] What if we just went to our business user and said,
+[12:20] just build a data flow, just build something that works,
+[12:22] just make it run the way you think it needs to run.
+[12:25] And then we throw an agent at that and say,
+[12:27] okay, take this M code, turn it into a Spark notebook
+[12:30] and then we can run and maintain it moving forward.
+[12:33] That is cool.
+[12:35] And why don't you actually take a look
+[12:36] at the representative slice this may be the one that i think is the most intimate for you and i
+[12:41] kind of thing okay so it's in the data engineering and development it's called representative slice
+[12:46] the the skill name is representative slice this builds a smaller copy of production for test oh
+[12:53] this is this is so needed a recent window uh every related row the awkward edge cases are kept
+[13:01] but sensitive data fields are masked, right?
+[13:04] So the phrase here is our test lake house
+[13:07] has a full, our test lake house is a full copy of prod,
+[13:10] build a smaller one.
+[13:12] So this is a great, another really good concept, Tommy,
+[13:15] that we've talked a lot about,
+[13:16] which is we don't need all of production data
+[13:19] to test and build the things that are upstream,
+[13:22] dev and test, nor should you give everyone
+[13:24] in dev or test all the production data
+[13:27] because it's expensive
+[13:28] and there might be sensitive information there.
+[13:31] you don't want to give them so you need to obfuscate that and make a copy of that information
+[13:34] to bring it to a previous step i'm gonna have to look at this one there's tommy i'm overwhelmed
+[13:38] you've just you've just shot my entire day like this is it i'm gonna have to play i'm gonna have
+[13:43] to like figure out which one of these skills can i use are these actually like can i really leverage
+[13:49] them this is impressive so and like i said you if you go to the bottom it tells you how to install
+[13:54] and you can choose which ones to install or you can just go obviously to your agent tell to install
+[13:59] certain section of skills here so there's a few more with from an agent point of view
+[14:03] turning an idea to production uh the what model should you choose for the right task
+[14:08] session harvester which turns corrections and discoveries into lasting improvements into its
+[14:13] own skill so like we're done for today what you know what should you learn that we should keep
+[14:18] uh there's a few prompt that a lot actually i'm doing that more like i do a lot of what did you
+[14:22] learn in this session what can we do better how can you improve your skills your your process so
+[14:27] it actually gets better over time yeah i do that a ton so anyway so this is what again we're calling
+[14:32] this is available to everyone in uh this is not a gift for me this is a gift for the world this is
+[14:38] a gift for the world but obviously you're the first to hear it so but it is officially public
+[14:42] as of today well and a lot of this gift is like stuff that mike's been complaining about for for
+[14:48] months now uh potentially getting getting solved here weekly security scan i like that one runs a
+[14:54] weeklies check for vulnerability dependencies secrets that are leaked post triage summary to
+[14:59] teams i actually use this exact skill or something very similar to this currently on my repos today
+[15:04] i have a scanner that runs you know hey go check all the current cves or any kind of risks items
+[15:11] and then go run that against all of our repos or projects and and produce to me an answer in teams
+[15:16] about when things are blowing up or have issues so like merry christmas that's gift one so what
+[15:23] what's your first what are your thoughts here okay one i'm impressed this how how deep this
+[15:27] how many skills are in this tommy i don't even know the answer the it has to be 42 because it's
+[15:34] the um the secret of the universe is 42 is that is that what it has to be those are the ones that
+[15:40] seem the most relevant to you we'll see i mean this is this isn't this is impressive because
+[15:44] this would normally be like one of these skills is our past right gift that we'd be giving to each
+[15:50] other um that's wild okay very cool all right uh one i'm i'm i love these i think a lot of these
+[15:59] skills i probably have hacked them together in a non-efficient way um i could definitely see me
+[16:04] incorporating these skills into my skills vault and then uh seeing if my agents can then pluck
+[16:10] those and use them and leverage them inside our workflows real real question tommy now that you've
+[16:16] made all these skills have you actually used any of these skills i did test a few out so yeah and
+[16:21] i mean like oh would you actually use them like would you like yeah so i think you would like
+[16:27] step back and say oh the skills test build bed uh which actually is this is one of my favorite ones
+[16:32] that i was excited for which is like i you know you have a skill that maybe you created or just
+[16:37] downloaded test it out to see if it works um the session harvester is a big one i'm going to
+[16:42] incorporate that one to notion. And then there's a knowledge card one that helps like, Hey, if the
+[16:47] agent keeps picking the wrong table, what should we do? Um, the fly out one is one I'm going to
+[16:51] really test out as well. Okay. Yeah. I think that's, I think the flat one is going to be one
+[16:57] that's going to be useful for me. Cause I, that was something that people I think want to build
+[17:01] in Power BI reports. Right. I think skills also tell me to some degree can make a lot of the report
+[17:06] writing patterns. Like there's a, when you build Power BI reports, there's a lot of patterns you're
+[17:11] using over and over again on how you how you build those reports i think really sitting back and
+[17:16] instead of focusing on all of our time on building the report i think if we step back and say what
+[17:21] is the process i use to build the report and focus a bit more on that we might actually get more use
+[17:26] out of like the agents and power bi reports i don't think they're going away um i do think part
+[17:31] of the power bay report landscapes lunch is getting eaten eaten by apps um but apps add a
+[17:37] whole new governance layer and new need for more security. And while you can do more, it adds more
+[17:44] risk. So I'll have to go use the risk assessment tool on all the apps I build inside Fabric and
+[17:51] say, what are the risks that we see here? Amazing. Okay. Like I said, skills are just the way to go,
+[17:57] I think for any, yeah, 100%. So for sure for this gift, so you said, you know, keep it or gift it,
+[18:03] right? So this is a, do I keep this gift or do I re gift this to somebody else? Well,
+[18:07] by default, you're already getting a re gift. It's already repo. It's already out there. It lives,
+[18:12] it lives there today. Uh, so I will definitely, I would very much keep this one. I think there's
+[18:16] a lot of useful things in here. Um, so this is, uh, I think this is good. I'm going to keep it.
+[18:22] Okay. So I'm going to take a note here. This is Tommy's first gift and I have the repo here. So
+[18:27] make sure I got to add notes to this in the repo around Tommy's gifts here. All right, cool.
+[18:31] excellent all right tommy here's my first attempt at a decent gif we'll see i'm gonna describe this
+[18:38] to you so um i'm gonna call this gift to you tommy i'm gonna call this super control okay
+[18:46] control okay all right so this is this is super control all right um in in episode around i think
+[18:52] it was around the 589 range we talked about um we need we need to generate a best practice
+[19:00] or best practices around your workflows using continuous integration and continuous deployment
+[19:07] yeah so there's there's not a really there's not a really clear uh pattern or or there's many
+[19:13] different patterns you could potentially use to build a pipeline of data or moving things from
+[19:20] dev to test to production, right? So that there's this pipeline. Microsoft has built deployment
+[19:25] pipelines, but now when you get into more complex systems and now we have agents, you don't really
+[19:30] need the deployment pipeline as much. You can deploy things however you want with GitHub actions
+[19:34] or, you know, some things are deployed easily through GitHub actions or definitions. Other
+[19:40] things are not, you know, anyways. Right. So what this tool does, this is a, it's a two-part tool.
+[19:46] the first thing it will do is it will scan the set number of workspaces that you want
+[19:50] tommy here's my three or four or five workspaces and it will scan them all for what's in them
+[19:56] it will assess are they notebooks are they warehouses are they one lakes are they semantic
+[20:02] models it'll understand the existing relationships between those artifacts because it can scan them
+[20:06] it can just read the workspace so it'll call the api it'll go grab the data for you and then what
+[20:11] What it does is when it looks at all those systems, it will then generate for you a plan.
+[20:17] It generates you a step-by-step, here's how you branch, here's what we recommend for your
+[20:21] commits, here's your deployment workflow, and it's all tailored to what's in the workspace.
+[20:27] So the idea here is you don't need to know all the CI, CD things.
+[20:31] You just describe how you think things should get out the door.
+[20:35] example, it will look at the users in the workspace and decide, well, Tommy's in every
+[20:42] single one of them, so you can see all of them, right? But there may be there's unique
+[20:45] users in your test workspace that's not in your production, right? It will suggest, here's
+[20:49] how we're going to notify those users when things appear in that workspace for those
+[20:53] users to test this. So then it recommends a full fabric command line interface, has
+[20:59] api commands and will then it'll just build out here's a recommendation this is your um your ci
+[21:07] plan boom here you go so almost like a fabric task flow studio for source control and or fabric
+[21:14] task flows yes so like like fabric task flows but like it generates it all of it for you yeah
+[21:21] yes you say i have data here that i guess stored but i need to push it here and i want to do source
+[21:27] control here how do i get it from here to here and it tells basically tell me the branching
+[21:31] strategies whoa whoa yeah right and i mean you can see what you've built right i mean maybe
+[21:38] you know uh my thing my thinking here is it's it's just trying to automate more of that it's
+[21:41] just trying to make that more easier let let an agent look at all the things figure out evaluate
+[21:45] and so this is total control um or you know full control the gift which is a tool or a solution
+[21:52] around automating that continuous integration
+[21:55] to your employment.
+[21:56] So you just build what you want,
+[21:57] say, I need to release this,
+[21:58] and it figures out the environments.
+[21:59] It figures out your release plan.
+[22:01] It'll just kind of recommend,
+[22:02] here's the best way to get you going
+[22:03] and set it all up for you
+[22:04] and just manages it for you.
+[22:06] You know, this makes so much sense
+[22:08] because if we are constantly bringing our agent
+[22:11] to, you know, help with merge
+[22:14] and conflict errors that happen,
+[22:16] like, you know, Copilot there,
+[22:18] I have a merge conflict
+[22:19] or I have a pull conflict here.
+[22:20] why don't i get to the source here when it comes to hey i have three workspaces that all are
+[22:27] interconnected what's the best source here you know like the best deployment here on terms of
+[22:32] which where workspaces live how do we push the data the right way plan that for me then push
+[22:37] that so that i'm not going to have those issues both in fabric and in source control this needs
+[22:42] to be i will i mean and yeah especially for organizations who are getting new to get it
+[22:47] right now they don't know what to do i again i i think i i don't think it's rocket science i think
+[22:53] the patterns kind of exist the agents know how to use them so it's more it's less about um
+[22:59] i'll also argue tommy i'm not gonna get i'm not as good as my other developers on the team
+[23:06] and but i know enough commands to like hey we're gonna merge this hey we're gonna commit this hey
+[23:12] i want you to rebase then commit it right there's a couple commands that i've learned and like why
+[23:17] can't the agent just figure this stuff out for me why can't the agent just like for teams that
+[23:20] aren't new to are new to this and just trying to figure this stuff out for the first time
+[23:23] i think the software development world of building apps have had a good way of studying and building
+[23:29] on top of git that's that's trained you're you learn you learn it it's part of how you build
+[23:34] things when we get into the bi world we're used to building like everything in excel
+[23:38] one-offs everything's in production we don't have the same rigor as what app development teams have
+[23:44] and i think with agents and things now we're able to bring a lot of that software terminology or the
+[23:48] software patterns total control how has the agent take care of that for you help be the orchestrator
+[23:55] for my source and i think i'm finding a lot of organizations right now like well we really want
+[23:59] to do fabric and we really want to do source control but this is completely new to us this
+[24:03] is a completely new horizon so setting it up the right way is the hardest part so help yeah like
+[24:09] look what i already have and then recommend the best path forward figure it out figure it out
+[24:14] about this yeah yeah we're in the era of ai like this should all just be like straightforward
+[24:19] simple i love this is this is important this is important i mean to prep the package for not just
+[24:25] myself but like i said for a lot of teams so i think this gift is something that i'm gonna keep
+[24:30] but i'm also going to see if i can buy myself and then give it to other people because like that's
+[24:34] such a good gift idea so you think other people need to borrow it like you know i think other
+[24:39] people can you give me the url of where you bought this from because i'm gonna i'm gonna go
+[24:42] yeah this is like the best air blower on the street and just like guys i have the best air
+[24:48] blower on the street so you can borrow at any time basically yeah so a lot of a lot of hands
+[24:54] need to be on this well mike thank you very much you're welcome all right that's a good one keep
+[24:58] it oh you're gonna keep this one i presume i'm gonna keep it and sell it definitely gonna keep
+[25:02] I'm going to keep it and sell it. Yeah. Keep it and sell it kind of thing. All right. All right.
+[25:06] On to your second gift, Tommy. All right, Mike. So we're here on our second gift now. And this is
+[25:14] a gift that I think you've created, but you didn't even know it yet. So this year you came up with a
+[25:20] new concept, actually a new metric. Do you remember what it was? Uh, from you, you mean as like a
+[25:28] microsoft metric or like one that i just kind of like i mean yeah it's something you yeah okay all
+[25:33] right i think i know what you're talking about so so i think what you're describing is i've been
+[25:39] kind of harping here the last couple weeks around agents are going to be the thing and so microsoft
+[25:44] has continually talked about monthly active users that's a metric that they use i think your apps
+[25:49] and and i think the number of agents that are going to be built are going to be different and
+[25:54] i think a new metric is required i've been talking about the monthly active agents inside my fabric
+[26:01] because i'm using agents for everything my agents build notebooks my agents create stuff in workspaces
+[26:05] like more and more tommy i'm using all my agents to like do things make things physically in fabric
+[26:10] now okay it's funny you say that because again monthly active users which is what microsoft
+[26:16] really uses to gauge all their products excel word power bi artifacts on what people are actually
+[26:23] using and i love that maa or monthly active agent so you know what i built it for you i've actually
+[26:29] built something for you agent oh yeah so uh and it's available i just sent you the link this is
+[26:35] again available in the description it is called fabric agent ops and what i thought here was i
+[26:42] wanted to not just obviously the metric anyone can create a metric but how do you set it up
+[26:46] so fabric agent op actually sets up for you with a sign in and install it will basically let you
+[26:53] know like okay sign into microsoft what workspace where do you want to it will deploy all the
+[26:58] artifacts it's a notebook a pipeline a two notebooks a pipeline semantic model report and
+[27:03] a fabric app and when you sign in and do this setup for the first time it's going to look at
+[27:08] your tent and go i think these principles are agents is that right or you can say let me select
+[27:14] the principal service principles that are agents in my tenant once you set them up you can label
+[27:21] them call what you want bam everything starts the first run through the first pipeline job
+[27:27] and you get a power app that gives you monthly active agents and this is a guide again a full
+[27:33] guided setup it allows everything into your the tenant's activity log and the data stays in your
+[27:39] tenant and what it actually allows you to do mike is see a bunch of data based on active agents the
+[27:46] first is see what agents or active agents are actually doing things in your tenant not just
+[27:53] your weekly or monthly count but also you can see what are they actually what artifact are they
+[27:59] actually touching semantic models lake houses reports not just that but what do they actually
+[28:04] do do they look at that artifact do they build on that artifact do they run something do they
+[28:09] write data to it so the events for a particular agent so we basically hey i had four agents that
+[28:16] looked at my semantic model and i one actually built a semantic model so that's the just the
+[28:22] number unique active agents that you can actually see the one that i think i'm more yeah how does
+[28:27] it know what an agent is doing like how does it know when an agent is doing something in your
+[28:30] tenant is it is it because you're registering registration yeah because you have the service
+[28:35] principle and the app registration so it can basically tie that to your audit log okay so
+[28:40] you're basically taking like the it's so it's essentially it's using the typical um uh user
+[28:48] metrics yeah right and so it's like normal user metrics but what happens in those user metrics is
+[28:54] when you get that data coming through the api there's a number of user user users i'm putting
+[29:00] air quotes here users that are like agent identities or app registration identities and
+[29:06] so you're assuming that the app registration identities are the things that are agents
+[29:11] doing things across your tenant yes right and you can actually select the one so we'll give you a
+[29:15] list of all the service principles you can call this one's the cloud one this one's the codex
+[29:20] this is the co-pilot service principle interesting name them and label them as you want so or you
+[29:25] like this one's actually yeah so that's the first one is that's the unique count well there's another
+[29:30] tab that's the total usage let's say you only have a single agent that you're working on or you want
+[29:34] to look at an organization and say how much things are agents actually doing total usage actually
+[29:39] shows up the work of every agent so it's not just the unique agents but it's looking at over time
+[29:44] the events by each workload on you know what we've had 700 semantic models built uh using agents or
+[29:52] 200 you know semantic models that ran or refreshed um a ton of things that i looked at a lake house
+[29:59] and i can see this over time select the data again look at the last 30 days or seven days
+[30:03] see this basically trending from day or month but maybe i want to look into a single agent
+[30:08] maybe i know that one is kind of rogue and i can go to the agent detail which is kind of that same
+[30:14] view for a single uh for one agent that you pick shows the tool and its owner the first and last
+[30:19] seen and you're going to basically check what it actually counts towards and the last ones again
+[30:23] is a setup where you can actually say i want to label each of these agents like you know what
+[30:28] uh the sp cloud marketing that's definitely an agent we want to save that but maybe contasso or
+[30:34] you know the power bi.tips that's a user so we don't want that to be an agent and that's how it
+[30:40] actually allows you to do it so again there's a command line that will do your setup guide for
+[30:45] you once you run the setup guide with the basic you know a few steps everything runs and of course
+[30:50] for you there's also a command line uh for you to look at candidates and verify okay good yeah i'm
+[30:56] glad there's a command line because there's a lot of command line what what kind of like i'm we wrote
+[31:00] a song about this tommy no command line no sale like we it's like there's no if it doesn't have
+[31:04] a command line i can't use the app and let me tie it in better use my skill oh you have a skill
+[31:10] Yeah, I had the skill from your DeCarlo to make sure that every application runs on command line.
+[31:17] So there you go.
+[31:18] So both these gifs work together like a Lego piece.
+[31:20] Oh, my gosh.
+[31:22] So monthly active agents, you can install this in any tenant.
+[31:24] Again, this is available publicly now.
+[31:26] But for you, Mike, I wanted you to be the first to actually have finally, because you've talked about it so many times, monthly active agents.
+[31:34] Oh, my gosh.
+[31:36] This is insane, Tommy.
+[31:38] Oh, my word.
+[31:39] i'm very proud about this one i love that these are super practical gifts tommy and like
+[31:45] in the past we were just like spitballing these things like this is insane that we're like
+[31:51] you've you've built two like hold on how do i look at can i does it tell me how many lines of code
+[31:58] it doesn't tell me i'm trying to figure like how many lines of code have you written
+[32:02] to make this thing work well i didn't write any lines of code
+[32:07] true statement but i mean again i talked a lot this is you talked a lot this is where things
+[32:14] happen okay all right interesting okay so what do you think do you want to keep it or you're
+[32:20] going to regift it you're going to store it 100 i'm keeping this i'm overwhelmed already because
+[32:25] i'm like how do i use all these skills how do i use all these things now like all this seems so
+[32:29] useful to me how am i going to like build with this like this is so cool so definitely keeping
+[32:34] this tommy this is one that's a winner uh there is there's no issue here in this one at all
+[32:39] i i love this now it's going to be like can i can i understand how to work it quick enough to get it
+[32:46] up and running and spun up in my in my environment super simple to get it set up you just love it
+[32:51] there's an install if you go to get a fabric ops i think it's at the bottom it's a pip x install
+[32:57] or pip install um and then you just start running the cd app npm and it starts running so it's super
+[33:05] easy and then it'll guide you through the setup it's a guided setup to make sure that you can
+[33:09] sign to your tenant there's a few prereqs like uh fabric capacity the tenants activity log
+[33:14] python 3 return you're good to go yep awesome okay i love this all right tommy i'm so i love
+[33:24] the gif thank you very much i appreciate the gift i'll just say that it's really good thank
+[33:27] you for burning all those tokens thank you thank you for using over half your claude subscription
+[33:32] sorry clients of tommy's he has no more credits left because he's building me dumb software that
+[33:41] did i get the top of this say to get add more credits i might have i might click on yes i did
+[33:46] oh no oh no i'm sorry well uh you did see that you did see oh my gosh i just realized i actually
+[33:52] spent actual money on you this christmas for the first time
+[33:55] all right well um tommy i'm gonna give you one here that i think i think you might enjoy
+[34:03] um so all right when i thank you very much for the gifts however i do feel like the two gifts
+[34:10] that you've given me so far have felt a little bit like you know they're good but they feel a
+[34:16] little bit like socks and underwear you know okay you get right utilities useful utility items right
+[34:22] oh no that's a bad thing not that i not that i don't like a really good tie and some really
+[34:27] great pants but they're but they're really like practical useful good things that you know you
+[34:33] you get a couple of those gifts every year you know that that year you give your wife pots and
+[34:37] pans and she's like what the heck are you doing but like we need good pots and pans like getting
+[34:40] like an air fryer kind of thing it's like it's super helpful but now i have to do something with
+[34:44] it exactly right and i gotta i gotta go work with it right so tommy this one is purely stupidity
+[34:52] all right so so this is this is going to be one i i don't know how this is going very minor testing
+[34:59] on this one so tommy i'm going to introduce to you my favorite game now called fabcraft
+[35:06] fabcraft is a you have to mine the deva data you have to harvest your reports from the trees
+[35:17] and you have to defend your tenant and this is all about uh your fabric tenant is now a
+[35:26] 2d video game where you have characters you build you build characters and then you go attack things
+[35:34] and you build pipelines and it's it's it's minecraft i mean it's it's like it's a
+[35:40] warcraft version two reimagined as a data game and so uh yeah i burned some tokens on this one
+[35:50] so this is there's a campaign you can do a skirmish uh there's even a little how to play
+[35:56] and all the characters are animated and so you you start with your tenant you build your tenant
+[36:01] and then from your tenant you go harvest and mine and go build and play against competitors in here
+[36:08] and all the things oh my gosh this looks incredible
+[36:14] so so tommy i did not buy you socks this time for this present um i it is a fan parody it's not
+[36:25] affiliated or endorsed by microsoft nothing here is a real thing but i thought you know if i had
+[36:32] to make a parody or an analogy of like how do i build with fabric what are all the things that
+[36:37] i'm fighting all the time i'm constantly trying to defend my tenant from evil business users that
+[36:42] are trying to um disrupt my pipelines and build new things and so this is a video game where you
+[36:50] can go ahead and play fabcraft and um you can go explore so this will be a fun game you can go try
+[36:56] it out see if you can go build your your land it's very untested tommy i just thought this was
+[37:02] kind of funny i did a little bit of playing with it it seemed to be pretty fun i've already mined
+[37:06] 840 data minerals in two minutes there you go this is mike you gotta walk me through how you
+[37:13] built this okay because this is i had the you know the text base against your game you basically got
+[37:18] the new ms dos version kind of thing this is this could only run this could not run on my operating
+[37:23] system for the fab request so walk you gotta walk me through this a little before we move on
+[37:28] so so whoa it basically kind of described like some of the main features or functionality that
+[37:34] i like about um warcraft the early version like the version two of these right and kind of said
+[37:41] this is what i'm looking for and i just threw this at fable like and i and tommy this was probably
+[37:46] like four paragraphs of prompts that's all that's it and i said i said go wild here's some graphics
+[37:52] Now, I did have to give it some adjustments.
+[37:54] So the original characters it made were like little stick block things that I did not like.
+[37:58] I said, look, I don't want that.
+[37:59] I had to give it a little bit more guidance around like, hey, I need you to build a character
+[38:02] that is like an animated GIF thing that animates the character in moving.
+[38:07] But here's the main functionality.
+[38:08] So I described a little bit like how I want the characters to run.
+[38:11] But then you can click on the tenant.
+[38:14] And then inside the tenant, you can train a data engineer.
+[38:18] How do I get to train?
+[38:19] so if you click on the the the tenant itself and the tenant is only so big oh yeah right so
+[38:24] so you only have your tenant has capacity units oh i see yes if you have if you have 12 so your
+[38:31] tenant can only have 12 users on one tenant so you have to get a second tenant established so
+[38:37] you can have more users because you can only have so many users and then i'm on an fa capacity
+[38:43] Yeah, exactly.
+[38:46] So you can take your users
+[38:48] and then you can have them go deploy them on a tree
+[38:51] and they will mine data from the Excel trees
+[38:54] and they'll bring the data back to the tenant.
+[38:57] Oh my God.
+[38:58] And so you collect resources,
+[38:59] you collect data, which is coming from mines.
+[39:03] You collect Excel reports, which comes from the trees.
+[39:06] And then you collect insights from shrines
+[39:09] or you creep through camps and you refine their goods
+[39:12] and you can buy extra heroes uh and you can get more upgrades so this is incredible
+[39:18] this is absolutely this looks so good and so polished it's pretty and you got the person
+[39:27] governor that's a great name too the more hands we need every unit needs capacity units wow
+[39:34] wow this is really impressive and so this is a world you can go explore you can go mine through
+[39:44] the trees uh you basically operate your fabric tenant as if it was a video game okay i'm building
+[39:50] a workspace now what what that's incredible isn't that amazing this is this is so smart okay you
+[40:02] know what i think we need to do with all the games that are coming out we need to have a github repo
+[40:06] that you can install all the games and then it opens up like ms dos you have to like select which
+[40:11] game you want to play because there's these are so many this okay i'm definitely keeping this okay
+[40:17] i mean you click on the the character to build things you can build a workspace you can build
+[40:23] a lake house you build all the items you can even build pipelines tommy there's type of mission is
+[40:28] really smooth too it's not bad it came together there's probably some refinement so
+[40:34] if the community wants so one the community i'd love to have the community kind of take a look at
+[40:38] this community what do you think um you can build a purview tower which i think that should be
+[40:43] disappearing soon but anyways it is what it is uh you can build a pipeline and a pipeline will
+[40:49] carry goods from a lake house to a tenant so you can you can build pipelines between things you can
+[40:53] build a warehouse um train sequel nights at f64 connection to the tenant so if i build a lake house
+[41:03] as far away well that's smart this is i'm impressed i'm i'm kind of blown away i want you know what i
+[41:14] want to build some event rangers that's there you go wow okay mike i'm blown away okay this is a
+[41:24] gift then this is a great gift wow i i'm you know i'm not just impressed that it's a game
+[41:30] i'm impressed on how smooth this looks because i love starcraft growing up yep yep this is such a
+[41:37] fan this is like the same so i liked warcraft you like starcraft same idea like from the same idea
+[41:42] like hey build a base make it big and one of the things that i absolutely loved about these games
+[41:48] when i was a kid which was i loved pushing the boundaries of like the game in a way that like
+[41:54] i just loved amassing lots of characters and then just being able to demolish the bad guys so like
+[42:00] i'm i was a huge fan of of that kind of stuff uh and being able to do this so anyways you'll also
+[42:05] see for those of you who are actually going to play the game you'll see uh there are evil characters
+[42:10] they'll come attack you there'll be uh servers that are dead in the grass there'll be file
+[42:14] cabinets with papers sitting out in front of them that are just kind of hanging around um
+[42:19] yeah it's uh it's kind of ridiculous okay yeah this is you we need to do one of your hour
+[42:26] we did this for fab request we need to do this for this yeah every time you build a workspace
+[42:31] online so every time you build a workspace you get a little bit more capacity you add
+[42:35] eight capacity and it's every time you build a workspace that's amazing okay i'm impressed all
+[42:41] right thank you mike that's really impressive that is really it just looks smooth man so okay
+[42:49] all right i guess i'm gonna have to go to my last gift and you i think you took away my thunder here
+[42:54] i you took there's definitely so i listen it's not like i was expecting too much from you today
+[43:01] but i'm like i think i'm gonna blow him away which he's wanted and you did a really good job
+[43:05] here so okay good let me then set up the scene for my last gift and this i struggled on the order
+[43:13] that i wanted to do the gifts that i had for you because i'm like okay the agents is pretty cool
+[43:18] but i thought about something i wanted to go back not just this year but years years of us talking
+[43:27] on this dang podcast and you always have loved your visuals you're the visual guy the theme
+[43:33] designer and i'm like i can't build you i can't build you themes anymore i'm not going to build
+[43:39] you anything around themes but visuals is a conversation you and i have had over back and
+[43:45] forth and you know you you are the person that you uh what was the um visual clutch how articulator
+[43:53] and then you had all the things you would do with the neb so visuals have obviously meant a lot to
+[43:58] you yeah so i thought to myself mike loves visuals and he's always taking a convoluted
+[44:06] way to get there because a lot of that was stuff was manual what if what if there's a way that
+[44:15] you know he wants custom visuals and he wants it in power bi what if he could just take a picture
+[44:22] or sketch it or just really just ask for it and it would actually generate and build a custom pb
+[44:29] pbi viz file and that my friend is what is power bi visual forge oh i like the name already
+[44:42] so why don't you go take a look at the github repo okay and this whole thing will help you generate
+[44:49] a visual a custom visual that starts with vagal light a custom visual okay right but anything
+[44:57] you want okay so i've tested this extensively well it's got a whole it's got a whole ask
+[45:04] ask agents thing inside this oh so you you can start with a screenshot you can start with a
+[45:10] diagram you can start with a picture or just say what you want that's the first part of this for
+[45:15] visual forge where everything you do is that first step of just okay you know what i want a
+[45:22] correlation chart right that's where you start okay maybe something basic and that gives you
+[45:28] this window that actually shows you okay what kind of data does it actually take which you kind of
+[45:34] build in the basic build a super straightforward generally does a great job of understanding what
+[45:39] you want yeah so then you're like okay i meant this and then the second step is actually refining
+[45:45] it where it goes did you mean these one of three options and you can choose one of the options
+[45:49] from there the the key to this and to me the secret sauce is what's called the refined process
+[45:55] where you can go through and actually either talk to the agent to help you know change things that
+[46:02] you want or just touch what you want to change in the visual itself so everything if you want
+[46:08] certain elements in there and you actually see the um the animation yeah this is pretty impressive
+[46:13] this is a pretty cool so you can this is really cool you actually watch the video with the watch
+[46:18] at work side you actually say you know what i actually want the lollipop chart to have a line
+[46:23] in it or you can actually add an element there that actually has you can add artifacts there
+[46:27] say embed this or bind that in so that's that first part with visual forge or again you can
+[46:33] sketch it or you can use ai and it knows charts it went through a ton of charts uh and i i gave
+[46:41] kind of extensive knowledge of data visualization theory so it can build anything that you're
+[46:48] trying to do so again you can arrange it by hand and then refine it that way so kind of it's almost
+[46:53] like you're building clay and you start doing something then you put in the oven it becomes
+[46:57] out the clay or you can just have the agent do it for you with the questions you have it checked
+[47:02] then you can test it in a power bi environment or something very close to it so you can interact
+[47:07] with it see how it actually works then it actually packages and builds out the pbiz file
+[47:12] um and it uses microsoft's own tools and it takes about 10 seconds um in the after the first time
+[47:20] and it downloads it and you can open the report in a test report in power by a desktop you can
+[47:25] also pick up where you left off if you wanted to make changes and it works with any other agent
+[47:30] that you want through you know copilot codex cloud code um and it works incredibly well so
+[47:36] i actually have it up on my computer it's windows right now and i wanted to chart just basically
+[47:42] when i first started running through this it was just doing a lot of cool bar charts yeah like okay
+[47:47] that's fine but i decided to sound like i want to go to things that i visuals that i always use when
+[47:54] like or that i used to like so one of them was like a radar chart or spider plot kind of thing
+[48:00] you know there's there and i want to take things that are now getting deprecated because of microsoft
+[48:04] because of R and Python, and the ones that I love,
+[48:08] so the radar chart is one, and it does a phenomenal job
+[48:12] when I can actually test it out.
+[48:14] Or the correlation plot.
+[48:16] Well, that was one of my favorite ones that Microsoft had.
+[48:20] And I can simply ask for a change.
+[48:22] I see what moves it together.
+[48:23] I can build and test it, or I can open up a Power BI desktop.
+[48:26] I can even publish and share it, and it works incredibly well
+[48:30] just to build out what a correlation plot looks like.
+[48:33] so this is pretty pretty special mike i'm not gonna lie it works incredibly well i know there's
+[48:42] a lot of things that we've done but visual affords to you build any custom visual you want
+[48:47] in a few in five to ten minutes this is cool i i like this idea of like generalizing like what
+[48:54] you're building this is neat i i'm gonna have to like really chew on this one this might turn into
+[48:57] a real product actually this is a really good idea i really love this i absolutely love this
+[49:03] this is so good yeah oh this is really good tommy i like this a lot okay i'm gonna have to like so
+[49:11] i don't tommy you have it running on your local machine so it's like i have it running on my
+[49:14] local machine yeah right now it's windows only i've already forked it uh i've already started
+[49:20] started the repo forked it uh i'm gonna go start playing with it on my own so uh yeah you've
+[49:24] definitely wasted my entire day tommy this is horrible now i'm i'm totally uh i've totally
+[49:31] my day is spent i don't it's not going to be able to be like yeah this is really good all right
+[49:37] awesome i absolutely love this yeah like i said there are definitely some refinements i want to
+[49:42] do like the the testing side of the refine i want to be able to actually select individual artifacts
+[49:47] right now um and i can i can add line charts and text to like certain things but so it's not perfect
+[49:53] so i i do want your ideas yeah um here but you can definitely check out there's a one of the
+[50:00] things too some tips here when you're asked cloud code you can actually refine it with questions
+[50:04] and you say basically it's going to take a picture run cloud code and they basically say
+[50:08] are here's some things i would recommend or you can do it just a sanity check with the check how
+[50:14] it looks um and i like how because i also try to make it i liked how microsoft built power bay
+[50:20] fabric apps and power bay desktop so you'll notice some similarities with it too
+[50:24] it does kind of look like that a bit so yeah that's so good okay i love this one keeping it
+[50:32] definitely keeping it gonna play with it uh love power bi visual forge this is good um i like i
+[50:38] like the idea like the concept i do a lot with visuals this is another winner for me uh i love
+[50:42] it okay all right tommy i have my last gift i'm gonna give you okay um this may be this may be a
+[50:51] pancake or a flop or i don't know if it's a flop or not we'll see we'll see how this goes
+[50:55] this one is a bit more practical this might be like some a nice new shirt or something like
+[51:00] that this is not as fun as the uh the video game that i built earlier i'm gonna call this one
+[51:06] um we'll see i called this miratron okay
+[51:15] this is like it's just called miratron okay so tommy i built you a hybrid version of what if
+[51:25] what if obsidian and what if notion and what if miro all had a baby what if all those softwares
+[51:34] was one single piece of software a graph database pages where you could build out specific notes or
+[51:43] things that you wanted to have a command line interface that would let you talk to all these
+[51:47] different things this has a command line interface in it yes what it's built into this so so think
+[51:54] think of you know if you had so write a page like you would normally do has like kanban boards where
+[51:59] you can do things you have tables of things where you can build tables of notes and pages
+[52:02] and so it's all the tommy i know you've been a big big fan of notion but you've also been a little
+[52:09] bit you've also been a little bit annoyed around with you know hey agent um i want you to you have
+[52:17] to spend money on notion to run an agent to have it build all the things that notion is doing
+[52:20] well why not lift your entire notion into your own source control and your own app that you can
+[52:26] build whatever you want in it and if it if notion doesn't do what you want great all you supply is
+[52:31] the agent with a command line interface and you get your own custom version of notion but you also
+[52:37] to get a whole whiteboarding area with Miro. So if you go into one of these pages on this
+[52:44] application, you can create a new page. On the left-hand side of the page, you have notes.
+[52:49] On the right-hand side of the page, you have a board, a whiteboard basically. And in the white
+[52:53] board, you can write text. You can do all the things you would normally do inside your application,
+[53:02] build diagrams, build images, all things that are right there. And it all acts like Miro is
+[53:06] next to your notes wow if you're in notes and you want to add links or tags to pages great you can
+[53:11] do that you can focus all your attention on just the board you can focus all your attention on just
+[53:16] the notes uh for the pages and clients and whatever you want to do it acts just like obsidian in the
+[53:22] fact that you have all these knowledge documents that you're building and pulling together wow
+[53:27] but then everything is tagged and added together in a graph and one of the things i i tried to build
+[53:32] was I said, hey, agent, make sure this is going to be performant
+[53:34] all the way to 50,000 data points
+[53:38] and high levels of connectivity between different ideas or concepts.
+[53:42] So it should be able to handle a graph database
+[53:47] with many, many items on the graph.
+[53:49] And then what you can do is you can search the graph
+[53:51] for any information you want.
+[53:52] So you just search for, you know, a guide or some information.
+[53:56] It will then find the information on the graph database
+[53:59] and then it will let you click into the notebook
+[54:01] and we'll go right to the notes,
+[54:02] which will then let you have the diagram or diagrams
+[54:05] if attached to that notes as well.
+[54:08] And so you can see your notes
+[54:09] and or diagrams all in one place.
+[54:11] So it's kind of like a merge of three different tools
+[54:14] that I would love to use and thought,
+[54:17] man, I really like these parts of Miro.
+[54:19] I really love these parts of Notion.
+[54:22] I love these parts of Obsidian.
+[54:24] What if I could have a baby
+[54:25] where all those things would come together?
+[54:27] And the only thing I didn't build,
+[54:29] there is an agent console so you can give your agent a cli to talk to it it has commands you
+[54:37] can run them directly from your agent to the web browser of the demo but you also deploy the best
+[54:42] part of all this is all of this lives in a rayfin application that really deployed inside fabric so
+[54:47] all the back end of this can be fully deployed as a rayfin project all the way into your fabric
+[54:54] backend. So any data you collect is your data. It's stored in your systems. It's stored in your
+[55:00] fabric and all of it would live there. I'm kind of blown away here. Is there any ability with this
+[55:10] to connect to any tools? Like if I wanted to actually import Notion or have my agent talk to
+[55:17] it? Yeah. Good question. So agents can talk to anything you want. So you could tell your agent,
+[55:22] here's the cli merge all this other stuff over into my new uh mirotron mirotron mirotron
+[55:33] mirotinon mirotion some random name but anyways um this is a so you could give it to that your
+[55:42] agent should be able to run the cli and so as long as the cli is there your agent can build as much
+[55:47] stuff or migrate as many things as it wants over to this new thing so it should be able to migrate
+[55:51] and build everything you need
+[55:52] directly inside the application for you
+[55:54] using the CLI.
+[55:57] It's pretty incredible.
+[55:59] And is it a web app only
+[56:01] or would it run on a computer like a desktop?
+[56:03] So I only built it as a web app
+[56:05] so to host it in a website.
+[56:07] But I think with a little bit of commanding,
+[56:09] you might throw some tokens at it
+[56:10] and see if you could get a Rust
+[56:11] local desktop distribution of it running
+[56:14] and it should work just fine.
+[56:15] The only trick I would maybe have there
+[56:17] is there's a series of API calls
+[56:19] you would need to make between this
+[56:20] and the Fabric backend, so it synchronizes.
+[56:23] But all that can be easily handled
+[56:24] with as your, sorry, Fabric
+[56:26] user-defined functions, Fabric UDFs.
+[56:29] And so then your application, your
+[56:30] desktop application could just ask you to sign in.
+[56:32] Once you sign in, all of your stuff in the backend
+[56:34] should also be able to go back and forth to the
+[56:36] backend as well. I'm really impressed
+[56:38] with the
+[56:40] usability of it. So like
+[56:42] as you said, I mean, Notion
+[56:44] is like my bread and
+[56:46] butter for everything right now.
+[56:48] My context harness.
+[56:50] i've always had trouble with graphs but just that's because i think my brain it's too much
+[56:56] for me at a certain point so the fact that overload overload it's overload kind of thing
+[57:00] or i can't think fast enough to actually do it or i can't meticulously drag things around in my
+[57:05] brain it's just like planking to me but the fact that i can have all the notes here and everything
+[57:10] right now and then it becomes the graph that way now i'm back and forth right you could write up
+[57:15] notes and say draw me a diagram explaining these notes or like again the thought here is it's all
+[57:20] it's all a list of items it's just things that are that make sense to you so um you can easily
+[57:27] build what you want to build here and just make what you want post-it notes diagram things right
+[57:33] next to your notes uh and then your agent should be aware of both things all in one plot all in
+[57:37] one spot so you can go back and forth easily between them dang i i'm pretty blown away right
+[57:44] now to know whoa frame like the there's drawing and also too you have the blocks in here which is
+[57:52] really impressive like the divider the table oh my gosh it looks so smooth again too like
+[58:00] what you did here with how quick man kudos mike so again for me is this right now going to take
+[58:09] over notion no like that yeah um but however i had just the idea here of how long did it take
+[58:20] you to build that's actually what i'm curious about so to build this one it probably took me
+[58:24] about 25 minutes and i just described what i wanted and maybe like a handful of refinements
+[58:32] and it did it pretty much that's scary that's absolutely scary yeah how quickly that took
+[58:40] this looks so good i love i mean it just feels good to click on like i don't know if that makes
+[58:46] any sense oh there's the kaban board and i can drag things of course i can drag things wow is
+[58:52] this html it's all it's all so if you if you go back so it's all a repo that i have um the repo
+[58:59] The repo right now currently is private, but the app is good to go.
+[59:02] Tommy, if you want to spend some time on it, let me know.
+[59:04] I'll add you as a contributor to it.
+[59:05] We'll maybe chew on it a little bit here and maybe refine it a bit
+[59:08] and then maybe push it out to the wild here.
+[59:10] But I got some ideas.
+[59:12] So it is, in fact, a GitHub Pages.
+[59:14] You can play with the GitHub Pages.
+[59:15] It's kind of like open source from the pages will run.
+[59:18] You can go demo the product.
+[59:20] You can see what it looks like.
+[59:21] But it really won't save anything for you inside Fabric
+[59:23] until we've figured out what the product actually looks like.
+[59:27] But yeah, um, the whole project is, um, JavaScript and HTML.
+[59:31] That's basically all it is.
+[59:34] Yes.
+[59:36] Very easy to fix and modify and adjust and make new things and
+[59:40] build whatever you want to build in it.
+[59:42] Okay.
+[59:43] Well, I'm impressed.
+[59:44] I, I definitely, for a lot of people who I know need to take notes, I'm
+[59:47] absolutely going to share this, but this has been a excellent Christmas, uh, season.
+[59:54] I will have to say.
+[59:55] well there we go we did i think we did pretty well we did okay
+[60:00] wow i'm still playing my um fab craft over here i'm trying to build more i need to build more
+[60:09] warehouses you have to make this shareable you have to make this like no like oh you can play
+[60:16] people online oh oh you mean like a multiplayer kind of thing yeah it's like multiplayer like
+[60:21] you can compete against oh that would be fun having two different uh people playing in the
+[60:25] same game that would be sick okay well mike i think we know what we're gonna be doing for
+[60:30] christmas but hey uh i this has been the best christmas secret santa we've done ever it's been
+[60:37] the best christmas ever seriously but how crazy is it that we went from uh we went from you know
+[60:48] just these i need to build a workspace in mine oh
+[60:52] that's what it says i need to build a workspace uh all right let me build a few workspaces but
+[61:01] the fact that all these years in the past we've had to go from oh sorry i know i just i just maxed
+[61:08] out my capacity units i was at 21 of 20 and i said you've maxed out your capacity uh production
+[61:14] runs at half speed now it's so good it's really good that's really involved too yes so yes that's
+[61:26] it's like playable it's like it like it says it's giving you like really clear instructions hey
+[61:31] build a lake house beside your second mine right it's telling you to build specific things uh where
+[61:36] that makes sense to to produce them i think yeah the lines line side of pipeline so you build the
+[61:42] lake house and you have to build a pipe oh i can move that way okay that's that's what i want to
+[61:47] do where are all my workers but no the fact that all the years in the past when yes um we've only
+[61:55] come up with ideas in the past it's never been able like and we delivered a full like this is
+[61:59] like three separate products we've delivered right and the fact that we actually have these
+[62:04] that all anyone who's listening you can download this so okay well you know what i think we got
+[62:12] to up our game for the next few years i can export to excel turn 100 data into 60 reports
+[62:17] this is incredible um we've never had this ability before and we look at just what we've done
+[62:26] and when we said this to each other too we're like let's just do something you know quick here
+[62:31] let's just try to build one thing and you and i both built we built five pretty incredible tools
+[62:36] i have to admit yeah this is this is pretty phenomenal i think this tommy is maybe even
+[62:41] going to get a dedicated uh website blog and or page around all the things that we built we need
+[62:45] to explain everything the heck that's going on here i think so i think i think that'd be great
+[62:49] there needs to be a video when we share a screen here so yes all right michael merry christmas to
+[62:55] you merry christmas to you as well tommy i hope you enjoyed the presents thank you all for listening
+[62:59] along here um all the links that of all the projects that we're talking about public or
+[63:04] private or whatever they are um there will be at least a demo of each of these projects available
+[63:08] for you on the website.
+[63:12] So they'll be on the website
+[63:13] and also in the description below.
+[63:14] So we'll make sure we have
+[63:14] a nice consolidated, clean list
+[63:17] of all the things that we've built
+[63:18] so you have a nice, easy look
+[63:19] at what we've created here.
+[63:21] And then you can enjoy
+[63:22] some of our Christmas presents as well.
+[63:23] Give us some feedback.
+[63:24] Let us know.
+[63:25] If we open source some of these projects,
+[63:27] let us know.
+[63:27] We'd love to have you contribute
+[63:29] or donate your tokens as well.
+[63:31] Help us refine these, make them better,
+[63:32] make them more interesting to play with.
+[63:34] Anyways, that being said,
+[63:36] thank you all so much.
+[63:37] We'll see you next time.
+[63:38] And Tommy, where else can you find the podcast?
+[63:40] You can find us in Apple, Spotify, wherever you get your podcast.
+[63:42] Make sure to subscribe and live a rating.
+[63:43] It helps us out a ton.
+[63:45] Do you have a question, idea, or topic that you want us to talk about in a future episode?
+[63:48] Head over to powerbay.tip.com to leave your name and a great question.
+[63:52] And finally, join us live every Tuesday and Thursday, 7, 30 a.m. Central
+[63:55] on all of Power Bay Tips' social media channels.
+[63:59] Awesome.
+[64:00] Thank you all so much.
+[64:01] And here's a nice song to leave you with at the end of this holiday season.
+[64:11] Lean your ear this way, don't you tell a single soul
+[64:17] What I'm going to say, refresh time is coming soon
+[64:23] Now you dear old lake, whisper what you'll bring to me
+[64:29] Tell me if you can, when the clock is striking twelve
+[64:37] When the batch runs deep
+[64:40] Down the pipeline, broad and black
+[64:44] With your rose you'll cream
+[64:46] All the tables you will find
+[64:50] Sitting in a row
+[64:53] Mine will be the cleanest one
+[64:57] You'll be sure to know
+[64:59] Johnny wants a semantic model
+[65:03] Susie wants a visual
+[65:05] Nelly wants a notebook
+[65:09] She thinks charts are trivial
+[65:11] As for me, my little brain isn't very bright
+[65:18] Choose for me, oh, data lake
+[65:22] What you think is right
+[65:25] Tommy and Mike, like I break in the day, I get your
